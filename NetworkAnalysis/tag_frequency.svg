@@ -1,0 +1,94 @@
+<svg width="800" height="1300" xmlns="http://www.w3.org/2000/svg">
+<rect width="100%" height="100%" fill="#f8f9fa" />
+<text x="400.0" y="30" font-family="Arial, sans-serif" font-size="20" font-weight="bold" text-anchor="middle">성경 태그 빈도 상위 30개</text>
+<text x="140" y="70.0" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="14" text-anchor="end">예수</text>
+<rect x="150" y="50" width="550.0" height="30" fill="#4dabf7" rx="4" />
+<text x="705.0" y="70.0" font-family="Arial, sans-serif" font-size="12" fill="#495057">1,140</text>
+<text x="140" y="110.0" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="14" text-anchor="end">하나님</text>
+<rect x="150" y="90" width="272.5877192982456" height="30" fill="#4dabf7" rx="4" />
+<text x="427.5877192982456" y="110.0" font-family="Arial, sans-serif" font-size="12" fill="#495057">565</text>
+<text x="140" y="150.0" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="14" text-anchor="end">사람</text>
+<rect x="150" y="130" width="240.26315789473685" height="30" fill="#4dabf7" rx="4" />
+<text x="395.2631578947369" y="150.0" font-family="Arial, sans-serif" font-size="12" fill="#495057">498</text>
+<text x="140" y="190.0" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="14" text-anchor="end">제자</text>
+<rect x="150" y="170" width="145.21929824561403" height="30" fill="#4dabf7" rx="4" />
+<text x="300.219298245614" y="190.0" font-family="Arial, sans-serif" font-size="12" fill="#495057">301</text>
+<text x="140" y="230.0" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="14" text-anchor="end">주</text>
+<rect x="150" y="210" width="135.5701754385965" height="30" fill="#4dabf7" rx="4" />
+<text x="290.5701754385965" y="230.0" font-family="Arial, sans-serif" font-size="12" fill="#495057">281</text>
+<text x="140" y="270.0" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="14" text-anchor="end">말하다</text>
+<rect x="150" y="250" width="124.47368421052632" height="30" fill="#4dabf7" rx="4" />
+<text x="279.4736842105263" y="270.0" font-family="Arial, sans-serif" font-size="12" fill="#495057">258</text>
+<text x="140" y="310.0" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="14" text-anchor="end">알다</text>
+<rect x="150" y="290" width="122.06140350877193" height="30" fill="#4dabf7" rx="4" />
+<text x="277.06140350877195" y="310.0" font-family="Arial, sans-serif" font-size="12" fill="#495057">253</text>
+<text x="140" y="350.0" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="14" text-anchor="end">말씀</text>
+<rect x="150" y="330" width="113.37719298245614" height="30" fill="#4dabf7" rx="4" />
+<text x="268.3771929824561" y="350.0" font-family="Arial, sans-serif" font-size="12" fill="#495057">235</text>
+<text x="140" y="390.0" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="14" text-anchor="end">보다</text>
+<rect x="150" y="370" width="110.48245614035088" height="30" fill="#4dabf7" rx="4" />
+<text x="265.4824561403509" y="390.0" font-family="Arial, sans-serif" font-size="12" fill="#495057">229</text>
+<text x="140" y="430.0" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="14" text-anchor="end">듣다</text>
+<rect x="150" y="410" width="109.03508771929825" height="30" fill="#4dabf7" rx="4" />
+<text x="264.03508771929825" y="430.0" font-family="Arial, sans-serif" font-size="12" fill="#495057">226</text>
+<text x="140" y="470.0" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="14" text-anchor="end">아버지</text>
+<rect x="150" y="450" width="94.56140350877193" height="30" fill="#4dabf7" rx="4" />
+<text x="249.56140350877195" y="470.0" font-family="Arial, sans-serif" font-size="12" fill="#495057">196</text>
+<text x="140" y="510.0" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="14" text-anchor="end">믿다</text>
+<rect x="150" y="490" width="82.01754385964912" height="30" fill="#4dabf7" rx="4" />
+<text x="237.01754385964912" y="510.0" font-family="Arial, sans-serif" font-size="12" fill="#495057">170</text>
+<text x="140" y="550.0" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="14" text-anchor="end">무리</text>
+<rect x="150" y="530" width="78.15789473684211" height="30" fill="#4dabf7" rx="4" />
+<text x="233.1578947368421" y="550.0" font-family="Arial, sans-serif" font-size="12" fill="#495057">162</text>
+<text x="140" y="590.0" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="14" text-anchor="end">베드로</text>
+<rect x="150" y="570" width="77.19298245614036" height="30" fill="#4dabf7" rx="4" />
+<text x="232.19298245614036" y="590.0" font-family="Arial, sans-serif" font-size="12" fill="#495057">160</text>
+<text x="140" y="630.0" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="14" text-anchor="end">죽다</text>
+<rect x="150" y="610" width="74.78070175438596" height="30" fill="#4dabf7" rx="4" />
+<text x="229.78070175438597" y="630.0" font-family="Arial, sans-serif" font-size="12" fill="#495057">155</text>
+<text x="140" y="670.0" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="14" text-anchor="end">오다</text>
+<rect x="150" y="650" width="74.78070175438596" height="30" fill="#4dabf7" rx="4" />
+<text x="229.78070175438597" y="670.0" font-family="Arial, sans-serif" font-size="12" fill="#495057">155</text>
+<text x="140" y="710.0" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="14" text-anchor="end">없다</text>
+<rect x="150" y="690" width="73.33333333333333" height="30" fill="#4dabf7" rx="4" />
+<text x="228.33333333333331" y="710.0" font-family="Arial, sans-serif" font-size="12" fill="#495057">152</text>
+<text x="140" y="750.0" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="14" text-anchor="end">주다</text>
+<rect x="150" y="730" width="72.85087719298245" height="30" fill="#4dabf7" rx="4" />
+<text x="227.85087719298247" y="750.0" font-family="Arial, sans-serif" font-size="12" fill="#495057">151</text>
+<text x="140" y="790.0" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="14" text-anchor="end">받다</text>
+<rect x="150" y="770" width="69.95614035087719" height="30" fill="#4dabf7" rx="4" />
+<text x="224.9561403508772" y="790.0" font-family="Arial, sans-serif" font-size="12" fill="#495057">145</text>
+<text x="140" y="830.0" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="14" text-anchor="end">보내다</text>
+<rect x="150" y="810" width="69.47368421052632" height="30" fill="#4dabf7" rx="4" />
+<text x="224.4736842105263" y="830.0" font-family="Arial, sans-serif" font-size="12" fill="#495057">144</text>
+<text x="140" y="870.0" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="14" text-anchor="end">그리스도</text>
+<rect x="150" y="850" width="68.99122807017544" height="30" fill="#4dabf7" rx="4" />
+<text x="223.99122807017545" y="870.0" font-family="Arial, sans-serif" font-size="12" fill="#495057">143</text>
+<text x="140" y="910.0" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="14" text-anchor="end">아들</text>
+<rect x="150" y="890" width="68.02631578947368" height="30" fill="#4dabf7" rx="4" />
+<text x="223.0263157894737" y="910.0" font-family="Arial, sans-serif" font-size="12" fill="#495057">141</text>
+<text x="140" y="950.0" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="14" text-anchor="end">말</text>
+<rect x="150" y="930" width="62.23684210526316" height="30" fill="#4dabf7" rx="4" />
+<text x="217.23684210526315" y="950.0" font-family="Arial, sans-serif" font-size="12" fill="#495057">129</text>
+<text x="140" y="990.0" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="14" text-anchor="end">행하다</text>
+<rect x="150" y="970" width="61.75438596491228" height="30" fill="#4dabf7" rx="4" />
+<text x="216.75438596491227" y="990.0" font-family="Arial, sans-serif" font-size="12" fill="#495057">128</text>
+<text x="140" y="1030.0" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="14" text-anchor="end">유대인</text>
+<rect x="150" y="1010" width="61.271929824561404" height="30" fill="#4dabf7" rx="4" />
+<text x="216.2719298245614" y="1030.0" font-family="Arial, sans-serif" font-size="12" fill="#495057">127</text>
+<text x="140" y="1070.0" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="14" text-anchor="end">요한</text>
+<rect x="150" y="1050" width="60.78947368421053" height="30" fill="#4dabf7" rx="4" />
+<text x="215.78947368421052" y="1070.0" font-family="Arial, sans-serif" font-size="12" fill="#495057">126</text>
+<text x="140" y="1110.0" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="14" text-anchor="end">죄</text>
+<rect x="150" y="1090" width="60.30701754385965" height="30" fill="#4dabf7" rx="4" />
+<text x="215.30701754385964" y="1110.0" font-family="Arial, sans-serif" font-size="12" fill="#495057">125</text>
+<text x="140" y="1150.0" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="14" text-anchor="end">집</text>
+<rect x="150" y="1130" width="58.377192982456144" height="30" fill="#4dabf7" rx="4" />
+<text x="213.37719298245614" y="1150.0" font-family="Arial, sans-serif" font-size="12" fill="#495057">121</text>
+<text x="140" y="1190.0" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="14" text-anchor="end">가다</text>
+<rect x="150" y="1170" width="57.41228070175438" height="30" fill="#4dabf7" rx="4" />
+<text x="212.41228070175438" y="1190.0" font-family="Arial, sans-serif" font-size="12" fill="#495057">119</text>
+<text x="140" y="1230.0" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="14" text-anchor="end">선지자</text>
+<rect x="150" y="1210" width="56.44736842105263" height="30" fill="#4dabf7" rx="4" />
+<text x="211.44736842105263" y="1230.0" font-family="Arial, sans-serif" font-size="12" fill="#495057">117</text>
+</svg>

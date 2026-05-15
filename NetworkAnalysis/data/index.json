@@ -1,0 +1,398 @@
+[
+  {
+    "book": "갈라디아서",
+    "file": "갈라디아서_network.json",
+    "node_count": 0,
+    "link_count": 0
+  },
+  {
+    "book": "고린도전서",
+    "file": "고린도전서_network.json",
+    "node_count": 0,
+    "link_count": 0
+  },
+  {
+    "book": "고린도후서",
+    "file": "고린도후서_network.json",
+    "node_count": 0,
+    "link_count": 0
+  },
+  {
+    "book": "골로새서",
+    "file": "골로새서_network.json",
+    "node_count": 0,
+    "link_count": 0
+  },
+  {
+    "book": "나훔",
+    "file": "나훔_network.json",
+    "node_count": 0,
+    "link_count": 0
+  },
+  {
+    "book": "누가복음",
+    "file": "누가복음_network.json",
+    "node_count": 1804,
+    "link_count": 12765
+  },
+  {
+    "book": "느헤미야",
+    "file": "느헤미야_network.json",
+    "node_count": 0,
+    "link_count": 0
+  },
+  {
+    "book": "다니엘",
+    "file": "다니엘_network.json",
+    "node_count": 0,
+    "link_count": 0
+  },
+  {
+    "book": "데살로니가전서",
+    "file": "데살로니가전서_network.json",
+    "node_count": 0,
+    "link_count": 0
+  },
+  {
+    "book": "데살로니가후서",
+    "file": "데살로니가후서_network.json",
+    "node_count": 0,
+    "link_count": 0
+  },
+  {
+    "book": "디도서",
+    "file": "디도서_network.json",
+    "node_count": 0,
+    "link_count": 0
+  },
+  {
+    "book": "디모데전서",
+    "file": "디모데전서_network.json",
+    "node_count": 0,
+    "link_count": 0
+  },
+  {
+    "book": "디모데후서",
+    "file": "디모데후서_network.json",
+    "node_count": 0,
+    "link_count": 0
+  },
+  {
+    "book": "레위기",
+    "file": "레위기_network.json",
+    "node_count": 0,
+    "link_count": 0
+  },
+  {
+    "book": "로마서",
+    "file": "로마서_network.json",
+    "node_count": 760,
+    "link_count": 4493
+  },
+  {
+    "book": "룻기",
+    "file": "룻기_network.json",
+    "node_count": 0,
+    "link_count": 0
+  },
+  {
+    "book": "마가복음",
+    "file": "마가복음_network.json",
+    "node_count": 1116,
+    "link_count": 8057
+  },
+  {
+    "book": "마태복음",
+    "file": "마태복음_network.json",
+    "node_count": 1501,
+    "link_count": 10619
+  },
+  {
+    "book": "말라기",
+    "file": "말라기_network.json",
+    "node_count": 0,
+    "link_count": 0
+  },
+  {
+    "book": "미가",
+    "file": "미가_network.json",
+    "node_count": 0,
+    "link_count": 0
+  },
+  {
+    "book": "민수기",
+    "file": "민수기_network.json",
+    "node_count": 0,
+    "link_count": 0
+  },
+  {
+    "book": "베드로전서",
+    "file": "베드로전서_network.json",
+    "node_count": 0,
+    "link_count": 0
+  },
+  {
+    "book": "베드로후서",
+    "file": "베드로후서_network.json",
+    "node_count": 0,
+    "link_count": 0
+  },
+  {
+    "book": "빌레몬서",
+    "file": "빌레몬서_network.json",
+    "node_count": 0,
+    "link_count": 0
+  },
+  {
+    "book": "빌립보서",
+    "file": "빌립보서_network.json",
+    "node_count": 0,
+    "link_count": 0
+  },
+  {
+    "book": "사도행전",
+    "file": "사도행전_network.json",
+    "node_count": 1232,
+    "link_count": 8742
+  },
+  {
+    "book": "사무엘상",
+    "file": "사무엘상_network.json",
+    "node_count": 0,
+    "link_count": 0
+  },
+  {
+    "book": "사무엘하",
+    "file": "사무엘하_network.json",
+    "node_count": 0,
+    "link_count": 0
+  },
+  {
+    "book": "사사기",
+    "file": "사사기_network.json",
+    "node_count": 0,
+    "link_count": 0
+  },
+  {
+    "book": "스가랴",
+    "file": "스가랴_network.json",
+    "node_count": 0,
+    "link_count": 0
+  },
+  {
+    "book": "스바냐",
+    "file": "스바냐_network.json",
+    "node_count": 0,
+    "link_count": 0
+  },
+  {
+    "book": "시편",
+    "file": "시편_network.json",
+    "node_count": 0,
+    "link_count": 0
+  },
+  {
+    "book": "신명기",
+    "file": "신명기_network.json",
+    "node_count": 0,
+    "link_count": 0
+  },
+  {
+    "book": "아가",
+    "file": "아가_network.json",
+    "node_count": 0,
+    "link_count": 0
+  },
+  {
+    "book": "아모스",
+    "file": "아모스_network.json",
+    "node_count": 0,
+    "link_count": 0
+  },
+  {
+    "book": "야고보서",
+    "file": "야고보서_network.json",
+    "node_count": 0,
+    "link_count": 0
+  },
+  {
+    "book": "에베소서",
+    "file": "에베소서_network.json",
+    "node_count": 0,
+    "link_count": 0
+  },
+  {
+    "book": "에스겔",
+    "file": "에스겔_network.json",
+    "node_count": 0,
+    "link_count": 0
+  },
+  {
+    "book": "에스더",
+    "file": "에스더_network.json",
+    "node_count": 0,
+    "link_count": 0
+  },
+  {
+    "book": "에스라",
+    "file": "에스라_network.json",
+    "node_count": 0,
+    "link_count": 0
+  },
+  {
+    "book": "여호수아",
+    "file": "여호수아_network.json",
+    "node_count": 0,
+    "link_count": 0
+  },
+  {
+    "book": "역대상",
+    "file": "역대상_network.json",
+    "node_count": 0,
+    "link_count": 0
+  },
+  {
+    "book": "역대하",
+    "file": "역대하_network.json",
+    "node_count": 0,
+    "link_count": 0
+  },
+  {
+    "book": "열왕기상",
+    "file": "열왕기상_network.json",
+    "node_count": 0,
+    "link_count": 0
+  },
+  {
+    "book": "열왕기하",
+    "file": "열왕기하_network.json",
+    "node_count": 0,
+    "link_count": 0
+  },
+  {
+    "book": "예레미야",
+    "file": "예레미야_network.json",
+    "node_count": 0,
+    "link_count": 0
+  },
+  {
+    "book": "예레미야애가",
+    "file": "예레미야애가_network.json",
+    "node_count": 0,
+    "link_count": 0
+  },
+  {
+    "book": "오바댜",
+    "file": "오바댜_network.json",
+    "node_count": 0,
+    "link_count": 0
+  },
+  {
+    "book": "요나",
+    "file": "요나_network.json",
+    "node_count": 0,
+    "link_count": 0
+  },
+  {
+    "book": "요엘",
+    "file": "요엘_network.json",
+    "node_count": 0,
+    "link_count": 0
+  },
+  {
+    "book": "요한계시록",
+    "file": "요한계시록_network.json",
+    "node_count": 0,
+    "link_count": 0
+  },
+  {
+    "book": "요한복음",
+    "file": "요한복음_network.json",
+    "node_count": 923,
+    "link_count": 8133
+  },
+  {
+    "book": "요한삼서",
+    "file": "요한삼서_network.json",
+    "node_count": 51,
+    "link_count": 144
+  },
+  {
+    "book": "요한이서",
+    "file": "요한이서_network.json",
+    "node_count": 53,
+    "link_count": 168
+  },
+  {
+    "book": "요한일서",
+    "file": "요한일서_network.json",
+    "node_count": 148,
+    "link_count": 879
+  },
+  {
+    "book": "욥기",
+    "file": "욥기_network.json",
+    "node_count": 0,
+    "link_count": 0
+  },
+  {
+    "book": "유다서",
+    "file": "유다서_network.json",
+    "node_count": 0,
+    "link_count": 0
+  },
+  {
+    "book": "이사야",
+    "file": "이사야_network.json",
+    "node_count": 0,
+    "link_count": 0
+  },
+  {
+    "book": "잠언",
+    "file": "잠언_network.json",
+    "node_count": 0,
+    "link_count": 0
+  },
+  {
+    "book": "전도서",
+    "file": "전도서_network.json",
+    "node_count": 0,
+    "link_count": 0
+  },
+  {
+    "book": "창세기",
+    "file": "창세기_network.json",
+    "node_count": 0,
+    "link_count": 0
+  },
+  {
+    "book": "출애굽기",
+    "file": "출애굽기_network.json",
+    "node_count": 0,
+    "link_count": 0
+  },
+  {
+    "book": "하박국",
+    "file": "하박국_network.json",
+    "node_count": 0,
+    "link_count": 0
+  },
+  {
+    "book": "학개",
+    "file": "학개_network.json",
+    "node_count": 0,
+    "link_count": 0
+  },
+  {
+    "book": "호세아",
+    "file": "호세아_network.json",
+    "node_count": 0,
+    "link_count": 0
+  },
+  {
+    "book": "히브리서",
+    "file": "히브리서_network.json",
+    "node_count": 0,
+    "link_count": 0
+  }
+]

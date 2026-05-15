@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bible Network Analysis</title>
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <style>
+        :root {
+            --bg-color: #0B0E14;
+            --panel-bg: rgba(26, 32, 44, 0.85);
+            --pearl-blue: #A0C4FF;
+            --text-color: #E0E0E0;
+            --font-serif: 'Nanum Myeongjo', 'Batang', serif;
+        }
+
+        body, html {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: var(--font-serif);
+            overflow: hidden;
+        }
+
+        #canvas-container {
+            width: 100%;
+            height: 100%;
+        }
+
+        #controls {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            z-index: 10;
+            background: var(--panel-bg);
+            padding: 15px;
+            border-radius: 8px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .control-group {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        select, input[type="range"] {
+            background: #2D3748;
+            color: white;
+            border: 1px solid #4A5568;
+            padding: 5px;
+            border-radius: 4px;
+            font-family: inherit;
+        }
+
+        #side-panel {
+            position: absolute;
+            top: 0;
+            right: -400px;
+            width: 350px;
+            height: 100%;
+            background: var(--panel-bg);
+            backdrop-filter: blur(15px);
+            border-left: 1px solid rgba(255, 255, 255, 0.1);
+            transition: right 0.3s ease;
+            z-index: 20;
+            padding: 20px;
+            overflow-y: auto;
+            box-sizing: border-box;
+        }
+
+        #side-panel.open {
+            right: 0;
+        }
+
+        .verse-card {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 15px;
+            border-radius: 6px;
+            margin-bottom: 15px;
+            border-left: 3px solid var(--pearl-blue);
+        }
+
+        .verse-ref {
+            font-weight: bold;
+            color: var(--pearl-blue);
+            margin-bottom: 5px;
+            font-size: 0.9em;
+        }
+
+        .verse-content {
+            line-height: 1.6;
+            font-size: 1.05em;
+        }
+
+        .node circle {
+            cursor: pointer;
+            stroke-width: 2px;
+        }
+
+        .node text {
+            pointer-events: none;
+            font-size: 12px;
+            text-anchor: middle;
+            fill: var(--text-color);
+        }
+
+        .link {
+            fill: none;
+            stroke: #4A5568;
+            stroke-opacity: 0.4;
+            transition: stroke 0.3s, stroke-opacity 0.3s;
+        }
+
+        .link.dashed {
+            stroke-dasharray: 5, 5;
+            stroke: var(--pearl-blue);
+            stroke-opacity: 0.8;
+        }
+
+        .node.faded { opacity: 0.1; }
+        .link.faded { opacity: 0.05; }
+        
+        .node.highlighted circle {
+            stroke: #fff;
+            filter: url(#glow);
+        }
+    </style>
+</head>
+<body>
+
+<div id="controls">
+    <div class="control-group">
+        <label for="book-select">성경: </label>
+        <select id="book-select">
+            <option value="">로딩 중...</option>
+        </select>
+    </div>
+    <div class="control-group">
+        <label for="cutoff-range">빈도 컷오프: <span id="cutoff-val">1</span></label>
+        <input type="range" id="cutoff-range" min="0" max="9" value="0">
+    </div>
+</div>
+
+<div id="side-panel">
+    <h2 id="panel-title">연결된 구절</h2>
+    <div id="verse-list"></div>
+</div>
+
+<div id="canvas-container">
+    <svg id="network-svg"></svg>
+</div>
+
+<script>
+    const svg = d3.select("#network-svg");
+    let width = window.innerWidth;
+    let height = window.innerHeight;
+
+    svg.attr("width", width).attr("height", height);
+
+    const zoom = d3.zoom().on("zoom", (event) => {
+        svg.select("g").attr("transform", event.transform);
+    });
+    svg.call(zoom);
+
+    const defs = svg.append("defs");
+    const filter = defs.append("filter").attr("id", "glow");
+    filter.append("feGaussianBlur").attr("stdDeviation", "2.5").attr("result", "coloredBlur");
+    const feMerge = filter.append("feMerge");
+    feMerge.append("feMergeNode").attr("in", "coloredBlur");
+    feMerge.append("feMergeNode").attr("in", "SourceGraphic");
+
+    let simulation, linkGroup, nodeGroup, hitGroup;
+    let rawData = null;
+    let filteredData = null;
+    let selectedNode = null;
+    let selectedEdge = null;
+    let cutoffValue = 1;
+
+    function getId(d) {
+        return (typeof d === 'object') ? d.id : d;
+    }
+
+    d3.json("data/index.json").then(index => {
+        const select = d3.select("#book-select");
+        select.selectAll("option").remove();
+        const validBooks = index.filter(item => item.node_count > 0);
+        validBooks.sort((a, b) => b.node_count - a.node_count);
+
+        if (validBooks.length === 0) {
+            select.append("option").text("태그 데이터 없음");
+            return;
+        }
+
+        select.insert("option", ":first-child")
+            .attr("value", "")
+            .text("분석할 성경을 선택하세요")
+            .property("selected", true);
+
+        validBooks.forEach(item => {
+            select.append("option")
+                .attr("value", item.file)
+                .text(`${item.book} (${item.node_count})`);
+        });
+
+        select.on("change", function() { 
+            if (this.value) loadNetwork(this.value); 
+            else {
+                svg.selectAll("g").remove();
+                rawData = null;
+            }
+        });
+    }).catch(err => {
+        d3.select("#book-select").html("<option>로딩 실패</option>");
+    });
+
+    d3.select("#cutoff-range").on("input", function() {
+        const powers = [1, 2, 4, 8, 16, 32, 64, 128, 256, 512];
+        cutoffValue = powers[+this.value];
+        d3.select("#cutoff-val").text(cutoffValue);
+        if (rawData) applyFilterAndRender();
+    });
+
+    function loadNetwork(fileName) {
+        d3.json(`data/${fileName}`).then(data => {
+            rawData = data;
+            applyFilterAndRender();
+        });
+    }
+
+    function applyFilterAndRender() {
+        const validNodeIds = new Set(rawData.nodes.filter(n => n.count >= cutoffValue).map(n => n.id));
+        
+        filteredData = {
+            book: rawData.book,
+            nodes: rawData.nodes.filter(n => validNodeIds.has(n.id)).map(n => ({...n})),
+            links: rawData.links.filter(l => {
+                const sId = getId(l.source);
+                const tId = getId(l.target);
+                return validNodeIds.has(sId) && validNodeIds.has(tId);
+            }).map(l => ({...l})),
+            verses: rawData.verses
+        };
+
+        selectedNode = null;
+        selectedEdge = null;
+        render(filteredData);
+    }
+
+    function render(data) {
+        svg.selectAll("g").remove();
+        const g = svg.append("g");
+
+        svg.call(zoom.transform, d3.zoomIdentity);
+
+        const centerX = width / 2;
+        const centerY = height / 2;
+        const maxRadius = Math.min(width, height) / 3;
+
+        data.nodes.forEach((node, i) => {
+            const angle = (i / data.nodes.length) * 2 * Math.PI;
+            const r = (1 - (node.size_level / 5)) * maxRadius * (0.8 + Math.random() * 0.4);
+            node.x = centerX + r * Math.cos(angle);
+            node.y = centerY + r * Math.sin(angle);
+        });
+
+        svg.call(zoom.on("zoom", (event) => {
+            g.attr("transform", event.transform);
+        }));
+
+        // 레이어 순서 조정: 간선 -> 클릭 영역 -> 노드(최상단)
+        linkGroup = g.append("g").attr("class", "links");
+        hitGroup = g.append("g").attr("class", "hit-layer");
+        nodeGroup = g.append("g").attr("class", "nodes");
+
+        simulation = d3.forceSimulation(data.nodes)
+            .force("link", d3.forceLink(data.links).id(d => d.id).distance(150))
+            .force("charge", d3.forceManyBody().strength(-500))
+            .force("center", d3.forceCenter(width / 2, height / 2))
+            .force("collision", d3.forceCollide().radius(d => d.size_level * 30));
+
+        const links = linkGroup.selectAll(".link-path")
+            .data(data.links)
+            .enter().append("path")
+            .attr("class", "link link-path")
+            .attr("stroke-width", d => Math.log(d.weight + 1) * 2 + 1)
+            .style("pointer-events", "none");
+
+        const linkHitAreas = hitGroup.selectAll(".link-hit")
+            .data(data.links)
+            .enter().append("path")
+            .attr("class", "link-hit")
+            .attr("fill", "none")
+            .attr("stroke", "transparent")
+            .attr("stroke-width", 25)
+            .style("cursor", "pointer")
+            .on("click", (event, d) => showVerses(event, d));
+
+        const nodes = nodeGroup.selectAll("g")
+            .data(data.nodes)
+            .enter().append("g")
+            .attr("class", "node")
+            .style("cursor", "pointer")
+            .call(drag(simulation))
+            .on("click", (event, d) => focusNode(event, d));
+
+        nodes.append("circle")
+            .attr("r", d => d.size_level * 12)
+            .attr("fill", d => d.size_level > 2 ? "#C3DAFF" : "#A0C4FF")
+            .style("filter", d => d.size_level > 2 ? "url(#glow)" : "none");
+
+        nodes.append("text")
+            .attr("dy", d => d.size_level * 10 + 15)
+            .text(d => d.id.replace(/^#/, ''))
+            .style("pointer-events", "none");
+
+        simulation.on("tick", () => {
+            const pathGen = d => {
+                const dx = d.target.x - d.source.x, dy = d.target.y - d.source.y;
+                const dr = Math.sqrt(dx * dx + dy * dy);
+                return `M${d.source.x},${d.source.y}A${dr},${dr} 0 0,1 ${d.target.x},${d.target.y}`;
+            };
+            links.attr("d", pathGen);
+            linkHitAreas.attr("d", pathGen);
+            nodes.attr("transform", d => `translate(${d.x},${d.y})`);
+        });
+    }
+
+    function focusNode(event, node) {
+        if (selectedNode && selectedNode.id === node.id) {
+            selectedNode = null;
+            selectedEdge = null;
+            updateVisuals();
+            simulation.force("center", d3.forceCenter(width / 2, height / 2)).force("radial", null).alpha(0.3).restart();
+            svg.transition().duration(750).call(zoom.transform, d3.zoomIdentity);
+            return;
+        }
+
+        selectedNode = node;
+        selectedEdge = null;
+        const neighbors = getNeighbors(node.id);
+
+        simulation.force("center", null).force("radial", d3.forceRadial(d => {
+            if (d.id === node.id) return 0;
+            if (neighbors.has(d.id)) return 200;
+            return 500;
+        }, width / 2, height / 2).strength(0.8)).alpha(0.5).restart();
+
+        updateVisuals();
+        event.stopPropagation();
+    }
+
+    function getNeighbors(nodeId) {
+        const neighbors = new Set();
+        neighbors.add(nodeId);
+        filteredData.links.forEach(l => {
+            const sId = getId(l.source);
+            const tId = getId(l.target);
+            if (sId === nodeId) neighbors.add(tId);
+            if (tId === nodeId) neighbors.add(sId);
+        });
+        return neighbors;
+    }
+
+    function updateVisuals() {
+        const neighbors = selectedNode ? getNeighbors(selectedNode.id) : null;
+        let contextNodes = new Set();
+        
+        if (selectedNode && selectedEdge) {
+            const u = getId(selectedEdge.source);
+            const v = getId(selectedEdge.target);
+            selectedEdge.verse_ids.forEach(vid => {
+                const verse = filteredData.verses[vid];
+                if (verse) {
+                    verse.tags.forEach(t => { if (t !== u && t !== v) contextNodes.add(t); });
+                }
+            });
+        }
+
+        d3.selectAll(".node").each(function(d) {
+            let isVisible = true;
+            let isHighlighted = false;
+            if (selectedNode) {
+                isVisible = neighbors.has(d.id);
+                isHighlighted = (d.id === selectedNode.id);
+                if (selectedEdge && contextNodes.has(d.id)) isVisible = true;
+            }
+            d3.select(this).classed("faded", !isVisible).classed("highlighted", isHighlighted);
+        });
+
+        d3.selectAll(".link-path").each(function(d) {
+            let isVisible = true;
+            let isDashed = false;
+
+            if (selectedNode) {
+                const sId = getId(d.source);
+                const tId = getId(d.target);
+
+                if (selectedEdge) {
+                    const selSId = getId(selectedEdge.source);
+                    const selTId = getId(selectedEdge.target);
+                    const isSelectedEdge = (sId === selSId && tId === selTId);
+                    const connectsToEdge = (sId === selSId || sId === selTId || tId === selSId || tId === selTId);
+                    const involvesContext = (contextNodes.has(sId) || contextNodes.has(tId));
+                    
+                    isDashed = !isSelectedEdge && connectsToEdge && involvesContext;
+                    isVisible = isSelectedEdge || isDashed;
+
+                    if (isSelectedEdge) {
+                        d3.select(this).style("stroke", "#FFF").style("stroke-opacity", 1).style("stroke-width", 5);
+                    } else {
+                        d3.select(this).style("stroke", null).style("stroke-opacity", null).style("stroke-width", null);
+                    }
+                } else {
+                    isVisible = (sId === selectedNode.id || tId === selectedNode.id);
+                    isDashed = false;
+                    d3.select(this).style("stroke", null).style("stroke-opacity", null).style("stroke-width", null);
+                }
+            }
+            d3.select(this).classed("faded", !isVisible).classed("dashed", isDashed);
+        });
+    }
+
+    function showVerses(event, link) {
+        if (!selectedNode) { event.stopPropagation(); return; }
+
+        const sId = getId(link.source);
+        const tId = getId(link.target);
+        const isDirectlyConnected = (sId === selectedNode.id || tId === selectedNode.id);
+
+        if (!isDirectlyConnected) { event.stopPropagation(); return; }
+        
+        selectedEdge = link;
+        updateVisuals();
+
+        const panel = d3.select("#side-panel");
+        const list = d3.select("#verse-list");
+        panel.classed("open", true);
+        list.html("");
+        d3.select("#panel-title").text(`${sId.replace('#','')} ↔ ${tId.replace('#','')}`);
+
+        link.verse_ids.forEach(vid => {
+            const v = filteredData.verses[vid];
+            if (!v) return;
+            const card = list.append("div").attr("class", "verse-card");
+            card.append("div").attr("class", "verse-ref").text(v.ref);
+            card.append("div").attr("class", "verse-content").text(v.content);
+        });
+        event.stopPropagation();
+    }
+
+    svg.on("click", () => { d3.select("#side-panel").classed("open", false); });
+
+    function drag(simulation) {
+        return d3.drag()
+            .on("start", (event) => {
+                if (!event.active) simulation.alphaTarget(0.3).restart();
+                event.subject.fx = event.subject.x;
+                event.subject.fy = event.subject.y;
+            })
+            .on("drag", (event) => {
+                event.subject.fx = event.x;
+                event.subject.fy = event.y;
+            })
+            .on("end", (event) => {
+                if (!event.active) simulation.alphaTarget(0);
+                event.subject.fx = null;
+                event.subject.fy = null;
+            });
+    }
+
+    window.addEventListener("resize", () => {
+        width = window.innerWidth; height = window.innerHeight;
+        svg.attr("width", width).attr("height", height);
+    });
+</script>
+
+</body>
+</html>

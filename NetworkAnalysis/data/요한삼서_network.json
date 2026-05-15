@@ -1,0 +1,2017 @@
+{
+  "book": "요한삼서",
+  "nodes": [
+    {
+      "id": "#장로",
+      "count": 1,
+      "size_level": 1
+    },
+    {
+      "id": "#사랑하다",
+      "count": 4,
+      "size_level": 1
+    },
+    {
+      "id": "#가이오",
+      "count": 1,
+      "size_level": 1
+    },
+    {
+      "id": "#편지하다",
+      "count": 1,
+      "size_level": 1
+    },
+    {
+      "id": "#영혼",
+      "count": 1,
+      "size_level": 1
+    },
+    {
+      "id": "#잘되다",
+      "count": 1,
+      "size_level": 1
+    },
+    {
+      "id": "#강건하다",
+      "count": 1,
+      "size_level": 1
+    },
+    {
+      "id": "#간구하다",
+      "count": 1,
+      "size_level": 1
+    },
+    {
+      "id": "#형제",
+      "count": 3,
+      "size_level": 1
+    },
+    {
+      "id": "#진리",
+      "count": 4,
+      "size_level": 1
+    },
+    {
+      "id": "#증거",
+      "count": 3,
+      "size_level": 1
+    },
+    {
+      "id": "#행하다",
+      "count": 5,
+      "size_level": 1
+    },
+    {
+      "id": "#기뻐하다",
+      "count": 1,
+      "size_level": 1
+    },
+    {
+      "id": "#자녀",
+      "count": 1,
+      "size_level": 1
+    },
+    {
+      "id": "#듣다",
+      "count": 1,
+      "size_level": 1
+    },
+    {
+      "id": "#즐거움",
+      "count": 1,
+      "size_level": 1
+    },
+    {
+      "id": "#나그네",
+      "count": 1,
+      "size_level": 1
+    },
+    {
+      "id": "#신실하다",
+      "count": 1,
+      "size_level": 1
+    },
+    {
+      "id": "#사랑",
+      "count": 1,
+      "size_level": 1
+    },
+    {
+      "id": "#하나님",
+      "count": 2,
+      "size_level": 1
+    },
+    {
+      "id": "#합당하다",
+      "count": 1,
+      "size_level": 1
+    },
+    {
+      "id": "#전송하다",
+      "count": 1,
+      "size_level": 1
+    },
+    {
+      "id": "#주",
+      "count": 1,
+      "size_level": 1
+    },
+    {
+      "id": "#이름",
+      "count": 1,
+      "size_level": 1
+    },
+    {
+      "id": "#나가다",
+      "count": 1,
+      "size_level": 1
+    },
+    {
+      "id": "#이방인",
+      "count": 1,
+      "size_level": 1
+    },
+    {
+      "id": "#받다",
+      "count": 2,
+      "size_level": 1
+    },
+    {
+      "id": "#영접하다",
+      "count": 1,
+      "size_level": 1
+    },
+    {
+      "id": "#마땅하다",
+      "count": 1,
+      "size_level": 1
+    },
+    {
+      "id": "#수고하다",
+      "count": 1,
+      "size_level": 1
+    },
+    {
+      "id": "#쓰다",
+      "count": 2,
+      "size_level": 1
+    },
+    {
+      "id": "#교회",
+      "count": 2,
+      "size_level": 1
+    },
+    {
+      "id": "#으뜸",
+      "count": 1,
+      "size_level": 1
+    },
+    {
+      "id": "#디오드레베",
+      "count": 1,
+      "size_level": 1
+    },
+    {
+      "id": "#접대하다",
+      "count": 2,
+      "size_level": 1
+    },
+    {
+      "id": "#악하다",
+      "count": 2,
+      "size_level": 1
+    },
+    {
+      "id": "#폄론하다",
+      "count": 1,
+      "size_level": 1
+    },
+    {
+      "id": "#쫓다",
+      "count": 1,
+      "size_level": 1
+    },
+    {
+      "id": "#본받다",
+      "count": 1,
+      "size_level": 1
+    },
+    {
+      "id": "#선하다",
+      "count": 1,
+      "size_level": 1
+    },
+    {
+      "id": "#속하다",
+      "count": 1,
+      "size_level": 1
+    },
+    {
+      "id": "#데메드리오",
+      "count": 1,
+      "size_level": 1
+    },
+    {
+      "id": "#참되다",
+      "count": 1,
+      "size_level": 1
+    },
+    {
+      "id": "#알다",
+      "count": 1,
+      "size_level": 1
+    },
+    {
+      "id": "#먹",
+      "count": 1,
+      "size_level": 1
+    },
+    {
+      "id": "#붓",
+      "count": 1,
+      "size_level": 1
+    },
+    {
+      "id": "#원하다",
+      "count": 1,
+      "size_level": 1
+    },
+    {
+      "id": "#속히",
+      "count": 1,
+      "size_level": 1
+    },
+    {
+      "id": "#보다",
+      "count": 1,
+      "size_level": 1
+    },
+    {
+      "id": "#바라다",
+      "count": 1,
+      "size_level": 1
+    },
+    {
+      "id": "#말하다",
+      "count": 1,
+      "size_level": 1
+    }
+  ],
+  "links": [
+    {
+      "source": "#가이오",
+      "target": "#사랑하다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_1"
+      ],
+      "triad_verses": [
+        "3jo_1_1"
+      ]
+    },
+    {
+      "source": "#가이오",
+      "target": "#장로",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_1"
+      ],
+      "triad_verses": [
+        "3jo_1_1"
+      ]
+    },
+    {
+      "source": "#가이오",
+      "target": "#편지하다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_1"
+      ],
+      "triad_verses": [
+        "3jo_1_1"
+      ]
+    },
+    {
+      "source": "#사랑하다",
+      "target": "#장로",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_1"
+      ],
+      "triad_verses": [
+        "3jo_1_1"
+      ]
+    },
+    {
+      "source": "#사랑하다",
+      "target": "#편지하다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_1"
+      ],
+      "triad_verses": [
+        "3jo_1_1"
+      ]
+    },
+    {
+      "source": "#장로",
+      "target": "#편지하다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_1"
+      ],
+      "triad_verses": [
+        "3jo_1_1"
+      ]
+    },
+    {
+      "source": "#간구하다",
+      "target": "#강건하다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_2"
+      ],
+      "triad_verses": [
+        "3jo_1_2"
+      ]
+    },
+    {
+      "source": "#간구하다",
+      "target": "#사랑하다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_2"
+      ],
+      "triad_verses": [
+        "3jo_1_2"
+      ]
+    },
+    {
+      "source": "#간구하다",
+      "target": "#영혼",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_2"
+      ],
+      "triad_verses": [
+        "3jo_1_2"
+      ]
+    },
+    {
+      "source": "#간구하다",
+      "target": "#잘되다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_2"
+      ],
+      "triad_verses": [
+        "3jo_1_2"
+      ]
+    },
+    {
+      "source": "#강건하다",
+      "target": "#사랑하다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_2"
+      ],
+      "triad_verses": [
+        "3jo_1_2"
+      ]
+    },
+    {
+      "source": "#강건하다",
+      "target": "#영혼",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_2"
+      ],
+      "triad_verses": [
+        "3jo_1_2"
+      ]
+    },
+    {
+      "source": "#강건하다",
+      "target": "#잘되다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_2"
+      ],
+      "triad_verses": [
+        "3jo_1_2"
+      ]
+    },
+    {
+      "source": "#사랑하다",
+      "target": "#영혼",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_2"
+      ],
+      "triad_verses": [
+        "3jo_1_2"
+      ]
+    },
+    {
+      "source": "#사랑하다",
+      "target": "#잘되다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_2"
+      ],
+      "triad_verses": [
+        "3jo_1_2"
+      ]
+    },
+    {
+      "source": "#영혼",
+      "target": "#잘되다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_2"
+      ],
+      "triad_verses": [
+        "3jo_1_2"
+      ]
+    },
+    {
+      "source": "#기뻐하다",
+      "target": "#증거",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_3"
+      ],
+      "triad_verses": [
+        "3jo_1_3"
+      ]
+    },
+    {
+      "source": "#기뻐하다",
+      "target": "#진리",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_3"
+      ],
+      "triad_verses": [
+        "3jo_1_3"
+      ]
+    },
+    {
+      "source": "#기뻐하다",
+      "target": "#행하다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_3"
+      ],
+      "triad_verses": [
+        "3jo_1_3"
+      ]
+    },
+    {
+      "source": "#기뻐하다",
+      "target": "#형제",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_3"
+      ],
+      "triad_verses": [
+        "3jo_1_3"
+      ]
+    },
+    {
+      "source": "#증거",
+      "target": "#진리",
+      "weight": 2,
+      "verse_ids": [
+        "3jo_1_3",
+        "3jo_1_12"
+      ],
+      "triad_verses": [
+        "3jo_1_12",
+        "3jo_1_3"
+      ]
+    },
+    {
+      "source": "#증거",
+      "target": "#행하다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_3"
+      ],
+      "triad_verses": [
+        "3jo_1_3"
+      ]
+    },
+    {
+      "source": "#증거",
+      "target": "#형제",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_3"
+      ],
+      "triad_verses": [
+        "3jo_1_3"
+      ]
+    },
+    {
+      "source": "#진리",
+      "target": "#행하다",
+      "weight": 2,
+      "verse_ids": [
+        "3jo_1_3",
+        "3jo_1_4"
+      ],
+      "triad_verses": [
+        "3jo_1_4",
+        "3jo_1_3"
+      ]
+    },
+    {
+      "source": "#진리",
+      "target": "#형제",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_3"
+      ],
+      "triad_verses": [
+        "3jo_1_3"
+      ]
+    },
+    {
+      "source": "#행하다",
+      "target": "#형제",
+      "weight": 3,
+      "verse_ids": [
+        "3jo_1_3",
+        "3jo_1_5",
+        "3jo_1_10"
+      ],
+      "triad_verses": [
+        "3jo_1_10",
+        "3jo_1_3",
+        "3jo_1_5"
+      ]
+    },
+    {
+      "source": "#듣다",
+      "target": "#자녀",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_4"
+      ],
+      "triad_verses": [
+        "3jo_1_4"
+      ]
+    },
+    {
+      "source": "#듣다",
+      "target": "#즐거움",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_4"
+      ],
+      "triad_verses": [
+        "3jo_1_4"
+      ]
+    },
+    {
+      "source": "#듣다",
+      "target": "#진리",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_4"
+      ],
+      "triad_verses": [
+        "3jo_1_4"
+      ]
+    },
+    {
+      "source": "#듣다",
+      "target": "#행하다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_4"
+      ],
+      "triad_verses": [
+        "3jo_1_4"
+      ]
+    },
+    {
+      "source": "#자녀",
+      "target": "#즐거움",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_4"
+      ],
+      "triad_verses": [
+        "3jo_1_4"
+      ]
+    },
+    {
+      "source": "#자녀",
+      "target": "#진리",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_4"
+      ],
+      "triad_verses": [
+        "3jo_1_4"
+      ]
+    },
+    {
+      "source": "#자녀",
+      "target": "#행하다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_4"
+      ],
+      "triad_verses": [
+        "3jo_1_4"
+      ]
+    },
+    {
+      "source": "#즐거움",
+      "target": "#진리",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_4"
+      ],
+      "triad_verses": [
+        "3jo_1_4"
+      ]
+    },
+    {
+      "source": "#즐거움",
+      "target": "#행하다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_4"
+      ],
+      "triad_verses": [
+        "3jo_1_4"
+      ]
+    },
+    {
+      "source": "#나그네",
+      "target": "#사랑하다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_5"
+      ],
+      "triad_verses": [
+        "3jo_1_5"
+      ]
+    },
+    {
+      "source": "#나그네",
+      "target": "#신실하다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_5"
+      ],
+      "triad_verses": [
+        "3jo_1_5"
+      ]
+    },
+    {
+      "source": "#나그네",
+      "target": "#행하다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_5"
+      ],
+      "triad_verses": [
+        "3jo_1_5"
+      ]
+    },
+    {
+      "source": "#나그네",
+      "target": "#형제",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_5"
+      ],
+      "triad_verses": [
+        "3jo_1_5"
+      ]
+    },
+    {
+      "source": "#사랑하다",
+      "target": "#신실하다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_5"
+      ],
+      "triad_verses": [
+        "3jo_1_5"
+      ]
+    },
+    {
+      "source": "#사랑하다",
+      "target": "#행하다",
+      "weight": 2,
+      "verse_ids": [
+        "3jo_1_5",
+        "3jo_1_11"
+      ],
+      "triad_verses": [
+        "3jo_1_11",
+        "3jo_1_5"
+      ]
+    },
+    {
+      "source": "#사랑하다",
+      "target": "#형제",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_5"
+      ],
+      "triad_verses": [
+        "3jo_1_5"
+      ]
+    },
+    {
+      "source": "#신실하다",
+      "target": "#행하다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_5"
+      ],
+      "triad_verses": [
+        "3jo_1_5"
+      ]
+    },
+    {
+      "source": "#신실하다",
+      "target": "#형제",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_5"
+      ],
+      "triad_verses": [
+        "3jo_1_5"
+      ]
+    },
+    {
+      "source": "#사랑",
+      "target": "#전송하다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_6"
+      ],
+      "triad_verses": [
+        "3jo_1_6"
+      ]
+    },
+    {
+      "source": "#사랑",
+      "target": "#증거",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_6"
+      ],
+      "triad_verses": [
+        "3jo_1_6"
+      ]
+    },
+    {
+      "source": "#사랑",
+      "target": "#하나님",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_6"
+      ],
+      "triad_verses": [
+        "3jo_1_6"
+      ]
+    },
+    {
+      "source": "#사랑",
+      "target": "#합당하다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_6"
+      ],
+      "triad_verses": [
+        "3jo_1_6"
+      ]
+    },
+    {
+      "source": "#전송하다",
+      "target": "#증거",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_6"
+      ],
+      "triad_verses": [
+        "3jo_1_6"
+      ]
+    },
+    {
+      "source": "#전송하다",
+      "target": "#하나님",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_6"
+      ],
+      "triad_verses": [
+        "3jo_1_6"
+      ]
+    },
+    {
+      "source": "#전송하다",
+      "target": "#합당하다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_6"
+      ],
+      "triad_verses": [
+        "3jo_1_6"
+      ]
+    },
+    {
+      "source": "#증거",
+      "target": "#하나님",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_6"
+      ],
+      "triad_verses": [
+        "3jo_1_6"
+      ]
+    },
+    {
+      "source": "#증거",
+      "target": "#합당하다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_6"
+      ],
+      "triad_verses": [
+        "3jo_1_6"
+      ]
+    },
+    {
+      "source": "#하나님",
+      "target": "#합당하다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_6"
+      ],
+      "triad_verses": [
+        "3jo_1_6"
+      ]
+    },
+    {
+      "source": "#나가다",
+      "target": "#받다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_7"
+      ],
+      "triad_verses": [
+        "3jo_1_7"
+      ]
+    },
+    {
+      "source": "#나가다",
+      "target": "#이름",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_7"
+      ],
+      "triad_verses": [
+        "3jo_1_7"
+      ]
+    },
+    {
+      "source": "#나가다",
+      "target": "#이방인",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_7"
+      ],
+      "triad_verses": [
+        "3jo_1_7"
+      ]
+    },
+    {
+      "source": "#나가다",
+      "target": "#주",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_7"
+      ],
+      "triad_verses": [
+        "3jo_1_7"
+      ]
+    },
+    {
+      "source": "#받다",
+      "target": "#이름",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_7"
+      ],
+      "triad_verses": [
+        "3jo_1_7"
+      ]
+    },
+    {
+      "source": "#받다",
+      "target": "#이방인",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_7"
+      ],
+      "triad_verses": [
+        "3jo_1_7"
+      ]
+    },
+    {
+      "source": "#받다",
+      "target": "#주",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_7"
+      ],
+      "triad_verses": [
+        "3jo_1_7"
+      ]
+    },
+    {
+      "source": "#이름",
+      "target": "#이방인",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_7"
+      ],
+      "triad_verses": [
+        "3jo_1_7"
+      ]
+    },
+    {
+      "source": "#이름",
+      "target": "#주",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_7"
+      ],
+      "triad_verses": [
+        "3jo_1_7"
+      ]
+    },
+    {
+      "source": "#이방인",
+      "target": "#주",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_7"
+      ],
+      "triad_verses": [
+        "3jo_1_7"
+      ]
+    },
+    {
+      "source": "#마땅하다",
+      "target": "#수고하다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_8"
+      ],
+      "triad_verses": [
+        "3jo_1_8"
+      ]
+    },
+    {
+      "source": "#마땅하다",
+      "target": "#영접하다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_8"
+      ],
+      "triad_verses": [
+        "3jo_1_8"
+      ]
+    },
+    {
+      "source": "#마땅하다",
+      "target": "#진리",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_8"
+      ],
+      "triad_verses": [
+        "3jo_1_8"
+      ]
+    },
+    {
+      "source": "#수고하다",
+      "target": "#영접하다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_8"
+      ],
+      "triad_verses": [
+        "3jo_1_8"
+      ]
+    },
+    {
+      "source": "#수고하다",
+      "target": "#진리",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_8"
+      ],
+      "triad_verses": [
+        "3jo_1_8"
+      ]
+    },
+    {
+      "source": "#영접하다",
+      "target": "#진리",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_8"
+      ],
+      "triad_verses": [
+        "3jo_1_8"
+      ]
+    },
+    {
+      "source": "#교회",
+      "target": "#디오드레베",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_9"
+      ],
+      "triad_verses": [
+        "3jo_1_9"
+      ]
+    },
+    {
+      "source": "#교회",
+      "target": "#쓰다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_9"
+      ],
+      "triad_verses": [
+        "3jo_1_9"
+      ]
+    },
+    {
+      "source": "#교회",
+      "target": "#으뜸",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_9"
+      ],
+      "triad_verses": [
+        "3jo_1_9"
+      ]
+    },
+    {
+      "source": "#교회",
+      "target": "#접대하다",
+      "weight": 2,
+      "verse_ids": [
+        "3jo_1_9",
+        "3jo_1_10"
+      ],
+      "triad_verses": [
+        "3jo_1_10",
+        "3jo_1_9"
+      ]
+    },
+    {
+      "source": "#디오드레베",
+      "target": "#쓰다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_9"
+      ],
+      "triad_verses": [
+        "3jo_1_9"
+      ]
+    },
+    {
+      "source": "#디오드레베",
+      "target": "#으뜸",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_9"
+      ],
+      "triad_verses": [
+        "3jo_1_9"
+      ]
+    },
+    {
+      "source": "#디오드레베",
+      "target": "#접대하다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_9"
+      ],
+      "triad_verses": [
+        "3jo_1_9"
+      ]
+    },
+    {
+      "source": "#쓰다",
+      "target": "#으뜸",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_9"
+      ],
+      "triad_verses": [
+        "3jo_1_9"
+      ]
+    },
+    {
+      "source": "#쓰다",
+      "target": "#접대하다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_9"
+      ],
+      "triad_verses": [
+        "3jo_1_9"
+      ]
+    },
+    {
+      "source": "#으뜸",
+      "target": "#접대하다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_9"
+      ],
+      "triad_verses": [
+        "3jo_1_9"
+      ]
+    },
+    {
+      "source": "#교회",
+      "target": "#악하다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_10"
+      ],
+      "triad_verses": [
+        "3jo_1_10"
+      ]
+    },
+    {
+      "source": "#교회",
+      "target": "#쫓다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_10"
+      ],
+      "triad_verses": [
+        "3jo_1_10"
+      ]
+    },
+    {
+      "source": "#교회",
+      "target": "#폄론하다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_10"
+      ],
+      "triad_verses": [
+        "3jo_1_10"
+      ]
+    },
+    {
+      "source": "#교회",
+      "target": "#행하다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_10"
+      ],
+      "triad_verses": [
+        "3jo_1_10"
+      ]
+    },
+    {
+      "source": "#교회",
+      "target": "#형제",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_10"
+      ],
+      "triad_verses": [
+        "3jo_1_10"
+      ]
+    },
+    {
+      "source": "#악하다",
+      "target": "#접대하다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_10"
+      ],
+      "triad_verses": [
+        "3jo_1_10"
+      ]
+    },
+    {
+      "source": "#악하다",
+      "target": "#쫓다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_10"
+      ],
+      "triad_verses": [
+        "3jo_1_10"
+      ]
+    },
+    {
+      "source": "#악하다",
+      "target": "#폄론하다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_10"
+      ],
+      "triad_verses": [
+        "3jo_1_10"
+      ]
+    },
+    {
+      "source": "#악하다",
+      "target": "#행하다",
+      "weight": 2,
+      "verse_ids": [
+        "3jo_1_10",
+        "3jo_1_11"
+      ],
+      "triad_verses": [
+        "3jo_1_10",
+        "3jo_1_11"
+      ]
+    },
+    {
+      "source": "#악하다",
+      "target": "#형제",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_10"
+      ],
+      "triad_verses": [
+        "3jo_1_10"
+      ]
+    },
+    {
+      "source": "#접대하다",
+      "target": "#쫓다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_10"
+      ],
+      "triad_verses": [
+        "3jo_1_10"
+      ]
+    },
+    {
+      "source": "#접대하다",
+      "target": "#폄론하다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_10"
+      ],
+      "triad_verses": [
+        "3jo_1_10"
+      ]
+    },
+    {
+      "source": "#접대하다",
+      "target": "#행하다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_10"
+      ],
+      "triad_verses": [
+        "3jo_1_10"
+      ]
+    },
+    {
+      "source": "#접대하다",
+      "target": "#형제",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_10"
+      ],
+      "triad_verses": [
+        "3jo_1_10"
+      ]
+    },
+    {
+      "source": "#쫓다",
+      "target": "#폄론하다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_10"
+      ],
+      "triad_verses": [
+        "3jo_1_10"
+      ]
+    },
+    {
+      "source": "#쫓다",
+      "target": "#행하다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_10"
+      ],
+      "triad_verses": [
+        "3jo_1_10"
+      ]
+    },
+    {
+      "source": "#쫓다",
+      "target": "#형제",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_10"
+      ],
+      "triad_verses": [
+        "3jo_1_10"
+      ]
+    },
+    {
+      "source": "#폄론하다",
+      "target": "#행하다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_10"
+      ],
+      "triad_verses": [
+        "3jo_1_10"
+      ]
+    },
+    {
+      "source": "#폄론하다",
+      "target": "#형제",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_10"
+      ],
+      "triad_verses": [
+        "3jo_1_10"
+      ]
+    },
+    {
+      "source": "#본받다",
+      "target": "#사랑하다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_11"
+      ],
+      "triad_verses": [
+        "3jo_1_11"
+      ]
+    },
+    {
+      "source": "#본받다",
+      "target": "#선하다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_11"
+      ],
+      "triad_verses": [
+        "3jo_1_11"
+      ]
+    },
+    {
+      "source": "#본받다",
+      "target": "#속하다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_11"
+      ],
+      "triad_verses": [
+        "3jo_1_11"
+      ]
+    },
+    {
+      "source": "#본받다",
+      "target": "#악하다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_11"
+      ],
+      "triad_verses": [
+        "3jo_1_11"
+      ]
+    },
+    {
+      "source": "#본받다",
+      "target": "#하나님",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_11"
+      ],
+      "triad_verses": [
+        "3jo_1_11"
+      ]
+    },
+    {
+      "source": "#본받다",
+      "target": "#행하다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_11"
+      ],
+      "triad_verses": [
+        "3jo_1_11"
+      ]
+    },
+    {
+      "source": "#사랑하다",
+      "target": "#선하다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_11"
+      ],
+      "triad_verses": [
+        "3jo_1_11"
+      ]
+    },
+    {
+      "source": "#사랑하다",
+      "target": "#속하다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_11"
+      ],
+      "triad_verses": [
+        "3jo_1_11"
+      ]
+    },
+    {
+      "source": "#사랑하다",
+      "target": "#악하다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_11"
+      ],
+      "triad_verses": [
+        "3jo_1_11"
+      ]
+    },
+    {
+      "source": "#사랑하다",
+      "target": "#하나님",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_11"
+      ],
+      "triad_verses": [
+        "3jo_1_11"
+      ]
+    },
+    {
+      "source": "#선하다",
+      "target": "#속하다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_11"
+      ],
+      "triad_verses": [
+        "3jo_1_11"
+      ]
+    },
+    {
+      "source": "#선하다",
+      "target": "#악하다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_11"
+      ],
+      "triad_verses": [
+        "3jo_1_11"
+      ]
+    },
+    {
+      "source": "#선하다",
+      "target": "#하나님",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_11"
+      ],
+      "triad_verses": [
+        "3jo_1_11"
+      ]
+    },
+    {
+      "source": "#선하다",
+      "target": "#행하다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_11"
+      ],
+      "triad_verses": [
+        "3jo_1_11"
+      ]
+    },
+    {
+      "source": "#속하다",
+      "target": "#악하다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_11"
+      ],
+      "triad_verses": [
+        "3jo_1_11"
+      ]
+    },
+    {
+      "source": "#속하다",
+      "target": "#하나님",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_11"
+      ],
+      "triad_verses": [
+        "3jo_1_11"
+      ]
+    },
+    {
+      "source": "#속하다",
+      "target": "#행하다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_11"
+      ],
+      "triad_verses": [
+        "3jo_1_11"
+      ]
+    },
+    {
+      "source": "#악하다",
+      "target": "#하나님",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_11"
+      ],
+      "triad_verses": [
+        "3jo_1_11"
+      ]
+    },
+    {
+      "source": "#하나님",
+      "target": "#행하다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_11"
+      ],
+      "triad_verses": [
+        "3jo_1_11"
+      ]
+    },
+    {
+      "source": "#데메드리오",
+      "target": "#받다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_12"
+      ],
+      "triad_verses": [
+        "3jo_1_12"
+      ]
+    },
+    {
+      "source": "#데메드리오",
+      "target": "#알다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_12"
+      ],
+      "triad_verses": [
+        "3jo_1_12"
+      ]
+    },
+    {
+      "source": "#데메드리오",
+      "target": "#증거",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_12"
+      ],
+      "triad_verses": [
+        "3jo_1_12"
+      ]
+    },
+    {
+      "source": "#데메드리오",
+      "target": "#진리",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_12"
+      ],
+      "triad_verses": [
+        "3jo_1_12"
+      ]
+    },
+    {
+      "source": "#데메드리오",
+      "target": "#참되다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_12"
+      ],
+      "triad_verses": [
+        "3jo_1_12"
+      ]
+    },
+    {
+      "source": "#받다",
+      "target": "#알다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_12"
+      ],
+      "triad_verses": [
+        "3jo_1_12"
+      ]
+    },
+    {
+      "source": "#받다",
+      "target": "#증거",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_12"
+      ],
+      "triad_verses": [
+        "3jo_1_12"
+      ]
+    },
+    {
+      "source": "#받다",
+      "target": "#진리",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_12"
+      ],
+      "triad_verses": [
+        "3jo_1_12"
+      ]
+    },
+    {
+      "source": "#받다",
+      "target": "#참되다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_12"
+      ],
+      "triad_verses": [
+        "3jo_1_12"
+      ]
+    },
+    {
+      "source": "#알다",
+      "target": "#증거",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_12"
+      ],
+      "triad_verses": [
+        "3jo_1_12"
+      ]
+    },
+    {
+      "source": "#알다",
+      "target": "#진리",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_12"
+      ],
+      "triad_verses": [
+        "3jo_1_12"
+      ]
+    },
+    {
+      "source": "#알다",
+      "target": "#참되다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_12"
+      ],
+      "triad_verses": [
+        "3jo_1_12"
+      ]
+    },
+    {
+      "source": "#증거",
+      "target": "#참되다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_12"
+      ],
+      "triad_verses": [
+        "3jo_1_12"
+      ]
+    },
+    {
+      "source": "#진리",
+      "target": "#참되다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_12"
+      ],
+      "triad_verses": [
+        "3jo_1_12"
+      ]
+    },
+    {
+      "source": "#먹",
+      "target": "#붓",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_13"
+      ],
+      "triad_verses": [
+        "3jo_1_13"
+      ]
+    },
+    {
+      "source": "#먹",
+      "target": "#쓰다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_13"
+      ],
+      "triad_verses": [
+        "3jo_1_13"
+      ]
+    },
+    {
+      "source": "#먹",
+      "target": "#원하다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_13"
+      ],
+      "triad_verses": [
+        "3jo_1_13"
+      ]
+    },
+    {
+      "source": "#붓",
+      "target": "#쓰다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_13"
+      ],
+      "triad_verses": [
+        "3jo_1_13"
+      ]
+    },
+    {
+      "source": "#붓",
+      "target": "#원하다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_13"
+      ],
+      "triad_verses": [
+        "3jo_1_13"
+      ]
+    },
+    {
+      "source": "#쓰다",
+      "target": "#원하다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_13"
+      ],
+      "triad_verses": [
+        "3jo_1_13"
+      ]
+    },
+    {
+      "source": "#말하다",
+      "target": "#바라다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_14"
+      ],
+      "triad_verses": [
+        "3jo_1_14"
+      ]
+    },
+    {
+      "source": "#말하다",
+      "target": "#보다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_14"
+      ],
+      "triad_verses": [
+        "3jo_1_14"
+      ]
+    },
+    {
+      "source": "#말하다",
+      "target": "#속히",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_14"
+      ],
+      "triad_verses": [
+        "3jo_1_14"
+      ]
+    },
+    {
+      "source": "#바라다",
+      "target": "#보다",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_14"
+      ],
+      "triad_verses": [
+        "3jo_1_14"
+      ]
+    },
+    {
+      "source": "#바라다",
+      "target": "#속히",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_14"
+      ],
+      "triad_verses": [
+        "3jo_1_14"
+      ]
+    },
+    {
+      "source": "#보다",
+      "target": "#속히",
+      "weight": 1,
+      "verse_ids": [
+        "3jo_1_14"
+      ],
+      "triad_verses": [
+        "3jo_1_14"
+      ]
+    }
+  ],
+  "verses": {
+    "3jo_1_1": {
+      "ref": "요삼1:1",
+      "content": "장로는 사랑하는 가이오 곧 나의 참으로 사랑하는 자에게 편지하노라",
+      "tags": [
+        "#장로",
+        "#사랑하다",
+        "#가이오",
+        "#편지하다"
+      ]
+    },
+    "3jo_1_2": {
+      "ref": "요삼1:2",
+      "content": "사랑하는 자여 ! 네 영혼이 잘 됨같이 네가 범사에 잘 되고 강건하기를 내가 간구하노라",
+      "tags": [
+        "#사랑하다",
+        "#영혼",
+        "#잘되다",
+        "#강건하다",
+        "#간구하다"
+      ]
+    },
+    "3jo_1_3": {
+      "ref": "요삼1:3",
+      "content": "형제들이 와서 네게 있는 진리를 증거하되 네가 진리 안에서 행한다 하니 내가 심히 기뻐하노라",
+      "tags": [
+        "#형제",
+        "#진리",
+        "#증거",
+        "#행하다",
+        "#기뻐하다"
+      ]
+    },
+    "3jo_1_4": {
+      "ref": "요삼1:4",
+      "content": "내가 내 자녀들이 진리 안에서 행한다 함을 듣는 것보다 더 즐거움이 없도다",
+      "tags": [
+        "#자녀",
+        "#진리",
+        "#행하다",
+        "#듣다",
+        "#즐거움"
+      ]
+    },
+    "3jo_1_5": {
+      "ref": "요삼1:5",
+      "content": "사랑하는 자여 ! 네가 무엇이든지 형제 곧 나그네 된 자들에게 행하는 것이 신실한 일이니",
+      "tags": [
+        "#사랑하다",
+        "#형제",
+        "#나그네",
+        "#행하다",
+        "#신실하다"
+      ]
+    },
+    "3jo_1_6": {
+      "ref": "요삼1:6",
+      "content": "저희가 회 앞에서 너의 사랑을 증거하였느니라 네가 하나님께 합당하게 저희를 전송하면 가하리로다",
+      "tags": [
+        "#사랑",
+        "#증거",
+        "#하나님",
+        "#합당하다",
+        "#전송하다"
+      ]
+    },
+    "3jo_1_7": {
+      "ref": "요삼1:7",
+      "content": "이는 저희가 주의 이름을 위하여 나가서 이방인에게 아무 것도 받지 아니함이라",
+      "tags": [
+        "#주",
+        "#이름",
+        "#나가다",
+        "#이방인",
+        "#받다"
+      ]
+    },
+    "3jo_1_8": {
+      "ref": "요삼1:8",
+      "content": "이러므로 우리가 이같은 자들을 영접하는 것이 마땅하니 이는 우리로 진리를 위하여 함께 수고하는 자가 되게 하려 함이니라",
+      "tags": [
+        "#영접하다",
+        "#마땅하다",
+        "#진리",
+        "#수고하다"
+      ]
+    },
+    "3jo_1_9": {
+      "ref": "요삼1:9",
+      "content": "내가 두어자를 교회에게 썼으나 저희 중에 으뜸되기를 좋아하는 디오드레베가 우리를 접대하지 아니하니",
+      "tags": [
+        "#쓰다",
+        "#교회",
+        "#으뜸",
+        "#디오드레베",
+        "#접대하다"
+      ]
+    },
+    "3jo_1_10": {
+      "ref": "요삼1:10",
+      "content": "이러므로 내가 가면 그 행한 일을 잊지 아니하리라 저가 악한 말로 우리를 망령되이 폄론하고도 유위부족하여 형제들을 접대치도 아니하고 접대하고자 하는 자를 금하여 교회에서 내어 쫓는도다",
+      "tags": [
+        "#행하다",
+        "#악하다",
+        "#폄론하다",
+        "#형제",
+        "#접대하다",
+        "#교회",
+        "#쫓다"
+      ]
+    },
+    "3jo_1_11": {
+      "ref": "요삼1:11",
+      "content": "사랑하는 자여 ! 악한 것을 본받지 말고 선한 것을 본받으라 선을 행하는 자는 하나님께 속하고 악을 행하는 자는 하나님을 뵈옵지 못하였느니라",
+      "tags": [
+        "#사랑하다",
+        "#악하다",
+        "#본받다",
+        "#선하다",
+        "#행하다",
+        "#하나님",
+        "#속하다"
+      ]
+    },
+    "3jo_1_12": {
+      "ref": "요삼1:12",
+      "content": "데메드리오는 뭇사람에게도, 진리에게도 증거를 받았으매 우리도 증거하노니 너는 우리의 증거가 참된 줄을 아느니라",
+      "tags": [
+        "#데메드리오",
+        "#진리",
+        "#증거",
+        "#받다",
+        "#참되다",
+        "#알다"
+      ]
+    },
+    "3jo_1_13": {
+      "ref": "요삼1:13",
+      "content": "내가 네게 쓸 것이 많으나 먹과 붓으로 쓰기를 원치 아니하고",
+      "tags": [
+        "#쓰다",
+        "#먹",
+        "#붓",
+        "#원하다"
+      ]
+    },
+    "3jo_1_14": {
+      "ref": "요삼1:14",
+      "content": "속히 보기를 바라노니 또한 우리가 면대하여 말하리라",
+      "tags": [
+        "#속히",
+        "#보다",
+        "#바라다",
+        "#말하다"
+      ]
+    }
+  }
+}
