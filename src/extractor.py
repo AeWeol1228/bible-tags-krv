@@ -8,10 +8,17 @@ from google.genai import types
 
 BATCH_SIZE = 150
 
-NT_ABBREVS = {
+ABBREVS = {
+    # 구약 (39권)
+    "gn", "ex", "lv", "nm", "dt",
+    "js", "jud", "rt", "1sm", "2sm", "1kgs", "2kgs", "1ch", "2ch", "ezr", "ne", "et",
+    "job", "ps", "prv", "ec", "so",
+    "is", "jr", "lm", "ez", "dn",
+    "ho", "jl", "am", "ob", "jn", "mi", "na", "hk", "zp", "hg", "zc", "ml",
+    # 신약 (27권)
     "mt", "mk", "lk", "jo", "act", "rm", "1co", "2co", "gl", "eph",
     "ph", "cl", "1ts", "2ts", "1tm", "2tm", "tt", "phm", "hb", "jm",
-    "1pe", "2pe", "1jo", "2jo", "3jo", "jd", "re"
+    "1pe", "2pe", "1jo", "2jo", "3jo", "jd", "re",
 }
 
 _client = None
@@ -61,7 +68,7 @@ def tag_book(book: dict, output_dir: str, delay: float = 6.1) -> tuple[dict, boo
     Returns (updated_book, completed).
     completed=False means quota was hit mid-way — partial progress is saved.
     """
-    if book["abbrev_en"] not in NT_ABBREVS:
+    if book["abbrev_en"] not in ABBREVS:
         return book, True
 
     client = _get_client()
