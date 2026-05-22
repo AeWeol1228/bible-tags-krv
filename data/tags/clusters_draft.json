@@ -1,0 +1,6134 @@
+{
+  "description": "태그 정규화 후보 초안 — status를 confirmed/rejected로 수정 후 apply_normalization.py 실행",
+  "stats": {
+    "total_unique": 5133,
+    "hapax_count": 2317,
+    "rare_count": 768,
+    "clusters_proposed": 317
+  },
+  "clusters": [
+    {
+      "canonical": "#말",
+      "aliases": [
+        "#말하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 199,
+      "freq_aliases": {
+        "#말하다": 344
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#말씀",
+      "aliases": [
+        "#말씀하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 318,
+      "freq_aliases": {
+        "#말씀하다": 58
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#사랑",
+      "aliases": [
+        "#사랑하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 148,
+      "freq_aliases": {
+        "#사랑하다": 125
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#행",
+      "aliases": [
+        "#행하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 6,
+      "freq_aliases": {
+        "#행하다": 224
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#무리",
+      "aliases": [
+        "#무리하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 172,
+      "freq_aliases": {
+        "#무리하다": 2
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#구원",
+      "aliases": [
+        "#구원하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 131,
+      "freq_aliases": {
+        "#구원하다": 27
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#일",
+      "aliases": [
+        "#일하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 136,
+      "freq_aliases": {
+        "#일하다": 22
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#대답",
+      "aliases": [
+        "#대답하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 63,
+      "freq_aliases": {
+        "#대답하다": 90
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#증거",
+      "aliases": [
+        "#증거하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 77,
+      "freq_aliases": {
+        "#증거하다": 59
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#기도",
+      "aliases": [
+        "#기도하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 58,
+      "freq_aliases": {
+        "#기도하다": 64
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#못",
+      "aliases": [
+        "#못하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 3,
+      "freq_aliases": {
+        "#못하다": 110
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#이름",
+      "aliases": [
+        "#이름하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 112,
+      "freq_aliases": {
+        "#이름하다": 1
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#피",
+      "aliases": [
+        "#피하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 72,
+      "freq_aliases": {
+        "#피하다": 26
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#생각",
+      "aliases": [
+        "#생각하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 42,
+      "freq_aliases": {
+        "#생각하다": 55
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#악",
+      "aliases": [
+        "#악하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 34,
+      "freq_aliases": {
+        "#악하다": 62
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#인자",
+      "aliases": [
+        "#인자하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 86,
+      "freq_aliases": {
+        "#인자하다": 3
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#함께",
+      "aliases": [
+        "#함께하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 69,
+      "freq_aliases": {
+        "#함께하다": 17
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#거룩",
+      "aliases": [
+        "#거룩하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 10,
+      "freq_aliases": {
+        "#거룩하다": 74
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#두려워",
+      "aliases": [
+        "#두려워하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 5,
+      "freq_aliases": {
+        "#두려워하다": 78
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#원",
+      "aliases": [
+        "#원하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 6,
+      "freq_aliases": {
+        "#원하다": 76
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#선",
+      "aliases": [
+        "#선하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 30,
+      "freq_aliases": {
+        "#선하다": 49
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#심판",
+      "aliases": [
+        "#심판하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 64,
+      "freq_aliases": {
+        "#심판하다": 14
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#전",
+      "aliases": [
+        "#전하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 6,
+      "freq_aliases": {
+        "#전하다": 66
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#기뻐",
+      "aliases": [
+        "#기뻐하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 5,
+      "freq_aliases": {
+        "#기뻐하다": 65
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#명",
+      "aliases": [
+        "#명하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 3,
+      "freq_aliases": {
+        "#명하다": 64
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#보",
+      "aliases": [
+        "#보이다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 1,
+      "freq_aliases": {
+        "#보이다": 64
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#복",
+      "aliases": [
+        "#복되다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 56,
+      "freq_aliases": {
+        "#복되다": 4
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#약속",
+      "aliases": [
+        "#약속하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 53,
+      "freq_aliases": {
+        "#약속하다": 6
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#시험",
+      "aliases": [
+        "#시험하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 37,
+      "freq_aliases": {
+        "#시험하다": 22
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#전파",
+      "aliases": [
+        "#전파하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 16,
+      "freq_aliases": {
+        "#전파하다": 42
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#진실",
+      "aliases": [
+        "#진실하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 49,
+      "freq_aliases": {
+        "#진실하다": 9
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#성",
+      "aliases": [
+        "#성하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 52,
+      "freq_aliases": {
+        "#성하다": 6
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#자랑",
+      "aliases": [
+        "#자랑하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 38,
+      "freq_aliases": {
+        "#자랑하다": 18
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#비유",
+      "aliases": [
+        "#비유하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 54,
+      "freq_aliases": {
+        "#비유하다": 1
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#권",
+      "aliases": [
+        "#권하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 4,
+      "freq_aliases": {
+        "#권하다": 49
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#감사",
+      "aliases": [
+        "#감사하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 25,
+      "freq_aliases": {
+        "#감사하다": 27
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#회개",
+      "aliases": [
+        "#회개하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 25,
+      "freq_aliases": {
+        "#회개하다": 25
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#예비",
+      "aliases": [
+        "#예비하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 14,
+      "freq_aliases": {
+        "#예비하다": 36
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#기록",
+      "aliases": [
+        "#기록하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 22,
+      "freq_aliases": {
+        "#기록하다": 27
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#해",
+      "aliases": [
+        "#해하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 35,
+      "freq_aliases": {
+        "#해하다": 12
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#영생",
+      "aliases": [
+        "#영생하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 46,
+      "freq_aliases": {
+        "#영생하다": 1
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#문안",
+      "aliases": [
+        "#문안하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 16,
+      "freq_aliases": {
+        "#문안하다": 30
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#편지",
+      "aliases": [
+        "#편지하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 36,
+      "freq_aliases": {
+        "#편지하다": 9
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#기록",
+      "aliases": [
+        "#기록되다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 22,
+      "freq_aliases": {
+        "#기록되다": 21
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#판단",
+      "aliases": [
+        "#판단하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 17,
+      "freq_aliases": {
+        "#판단하다": 26
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#예언",
+      "aliases": [
+        "#예언하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 33,
+      "freq_aliases": {
+        "#예언하다": 10
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#청",
+      "aliases": [
+        "#청하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 1,
+      "freq_aliases": {
+        "#청하다": 41
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#발",
+      "aliases": [
+        "#발하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 41,
+      "freq_aliases": {
+        "#발하다": 1
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#원수",
+      "aliases": [
+        "#원수되다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 41,
+      "freq_aliases": {
+        "#원수되다": 1
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#근심",
+      "aliases": [
+        "#근심하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 28,
+      "freq_aliases": {
+        "#근심하다": 14
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#영접",
+      "aliases": [
+        "#영접하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 13,
+      "freq_aliases": {
+        "#영접하다": 29
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#유익",
+      "aliases": [
+        "#유익하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 20,
+      "freq_aliases": {
+        "#유익하다": 21
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#상",
+      "aliases": [
+        "#상하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 30,
+      "freq_aliases": {
+        "#상하다": 11
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#긍휼",
+      "aliases": [
+        "#긍휼하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 37,
+      "freq_aliases": {
+        "#긍휼하다": 4
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#참",
+      "aliases": [
+        "#참되다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 11,
+      "freq_aliases": {
+        "#참되다": 30
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#순종",
+      "aliases": [
+        "#순종하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 18,
+      "freq_aliases": {
+        "#순종하다": 22
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#영원",
+      "aliases": [
+        "#영원하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 22,
+      "freq_aliases": {
+        "#영원하다": 18
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#간구",
+      "aliases": [
+        "#간구하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 19,
+      "freq_aliases": {
+        "#간구하다": 20
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#귀",
+      "aliases": [
+        "#귀하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 27,
+      "freq_aliases": {
+        "#귀하다": 11
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#핍박",
+      "aliases": [
+        "#핍박하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 17,
+      "freq_aliases": {
+        "#핍박하다": 20
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#온전",
+      "aliases": [
+        "#온전하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 7,
+      "freq_aliases": {
+        "#온전하다": 29
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#충만",
+      "aliases": [
+        "#충만하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 9,
+      "freq_aliases": {
+        "#충만하다": 26
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#경건",
+      "aliases": [
+        "#경건하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 19,
+      "freq_aliases": {
+        "#경건하다": 16
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#멸망",
+      "aliases": [
+        "#멸망하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 22,
+      "freq_aliases": {
+        "#멸망하다": 13
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#불의",
+      "aliases": [
+        "#불의하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 28,
+      "freq_aliases": {
+        "#불의하다": 6
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#속",
+      "aliases": [
+        "#속하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 9,
+      "freq_aliases": {
+        "#속하다": 24
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#맹세",
+      "aliases": [
+        "#맹세하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 20,
+      "freq_aliases": {
+        "#맹세하다": 13
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#경배",
+      "aliases": [
+        "#경배하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 9,
+      "freq_aliases": {
+        "#경배하다": 23
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#수고",
+      "aliases": [
+        "#수고하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 15,
+      "freq_aliases": {
+        "#수고하다": 17
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#미혹",
+      "aliases": [
+        "#미혹하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 8,
+      "freq_aliases": {
+        "#미혹하다": 23
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#훼방",
+      "aliases": [
+        "#훼방하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 13,
+      "freq_aliases": {
+        "#훼방하다": 18
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#찬송",
+      "aliases": [
+        "#찬송하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 19,
+      "freq_aliases": {
+        "#찬송하다": 12
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#담대",
+      "aliases": [
+        "#담대하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 6,
+      "freq_aliases": {
+        "#담대하다": 25
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#부인",
+      "aliases": [
+        "#부인하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 6,
+      "freq_aliases": {
+        "#부인하다": 25
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#평안",
+      "aliases": [
+        "#평안하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 21,
+      "freq_aliases": {
+        "#평안하다": 9
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#염려",
+      "aliases": [
+        "#염려하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 11,
+      "freq_aliases": {
+        "#염려하다": 19
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#대적",
+      "aliases": [
+        "#대적하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 3,
+      "freq_aliases": {
+        "#대적하다": 26
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#가난",
+      "aliases": [
+        "#가난하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 5,
+      "freq_aliases": {
+        "#가난하다": 24
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#위로",
+      "aliases": [
+        "#위로하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 22,
+      "freq_aliases": {
+        "#위로하다": 7
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#금",
+      "aliases": [
+        "#금하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 16,
+      "freq_aliases": {
+        "#금하다": 13
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#송사",
+      "aliases": [
+        "#송사하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 15,
+      "freq_aliases": {
+        "#송사하다": 13
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#거짓",
+      "aliases": [
+        "#거짓하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 26,
+      "freq_aliases": {
+        "#거짓하다": 1
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#비밀",
+      "aliases": [
+        "#비밀하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 26,
+      "freq_aliases": {
+        "#비밀하다": 1
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#복종",
+      "aliases": [
+        "#복종하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 8,
+      "freq_aliases": {
+        "#복종하다": 19
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#기억",
+      "aliases": [
+        "#기억하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 5,
+      "freq_aliases": {
+        "#기억하다": 22
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#허락",
+      "aliases": [
+        "#허락하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 10,
+      "freq_aliases": {
+        "#허락하다": 17
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#정죄",
+      "aliases": [
+        "#정죄하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 14,
+      "freq_aliases": {
+        "#정죄하다": 13
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#제사",
+      "aliases": [
+        "#제사하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 25,
+      "freq_aliases": {
+        "#제사하다": 2
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#책",
+      "aliases": [
+        "#책하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 25,
+      "freq_aliases": {
+        "#책하다": 1
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#폐",
+      "aliases": [
+        "#폐하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 3,
+      "freq_aliases": {
+        "#폐하다": 23
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#언약",
+      "aliases": [
+        "#언약하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 25,
+      "freq_aliases": {
+        "#언약하다": 1
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#강",
+      "aliases": [
+        "#강하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 9,
+      "freq_aliases": {
+        "#강하다": 17
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#전파",
+      "aliases": [
+        "#전파되다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 16,
+      "freq_aliases": {
+        "#전파되다": 9
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#음행",
+      "aliases": [
+        "#음행하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 17,
+      "freq_aliases": {
+        "#음행하다": 8
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#위",
+      "aliases": [
+        "#위하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 5,
+      "freq_aliases": {
+        "#위하다": 19
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#책망",
+      "aliases": [
+        "#책망하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 14,
+      "freq_aliases": {
+        "#책망하다": 10
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#의논",
+      "aliases": [
+        "#의논하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 9,
+      "freq_aliases": {
+        "#의논하다": 15
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#간음",
+      "aliases": [
+        "#간음하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 13,
+      "freq_aliases": {
+        "#간음하다": 11
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#장사",
+      "aliases": [
+        "#장사하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 6,
+      "freq_aliases": {
+        "#장사하다": 18
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#외식",
+      "aliases": [
+        "#외식하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 19,
+      "freq_aliases": {
+        "#외식하다": 5
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#결박",
+      "aliases": [
+        "#결박하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 15,
+      "freq_aliases": {
+        "#결박하다": 9
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#범죄",
+      "aliases": [
+        "#범죄하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 18,
+      "freq_aliases": {
+        "#범죄하다": 6
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#지체",
+      "aliases": [
+        "#지체하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 20,
+      "freq_aliases": {
+        "#지체하다": 3
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#합당",
+      "aliases": [
+        "#합당하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 1,
+      "freq_aliases": {
+        "#합당하다": 22
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#인도",
+      "aliases": [
+        "#인도하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 3,
+      "freq_aliases": {
+        "#인도하다": 20
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#분쟁",
+      "aliases": [
+        "#분쟁하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 14,
+      "freq_aliases": {
+        "#분쟁하다": 9
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#신령",
+      "aliases": [
+        "#신령하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 4,
+      "freq_aliases": {
+        "#신령하다": 19
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#인내",
+      "aliases": [
+        "#인내하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 21,
+      "freq_aliases": {
+        "#인내하다": 1
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#속",
+      "aliases": [
+        "#속이다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 9,
+      "freq_aliases": {
+        "#속이다": 13
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#하나",
+      "aliases": [
+        "#하나되다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 21,
+      "freq_aliases": {
+        "#하나되다": 1
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#경계",
+      "aliases": [
+        "#경계하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 6,
+      "freq_aliases": {
+        "#경계하다": 15
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#참예",
+      "aliases": [
+        "#참예하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 3,
+      "freq_aliases": {
+        "#참예하다": 18
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#자유",
+      "aliases": [
+        "#자유하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 15,
+      "freq_aliases": {
+        "#자유하다": 6
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#권면",
+      "aliases": [
+        "#권면하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 13,
+      "freq_aliases": {
+        "#권면하다": 8
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#망",
+      "aliases": [
+        "#망하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 2,
+      "freq_aliases": {
+        "#망하다": 19
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#부족",
+      "aliases": [
+        "#부족하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 6,
+      "freq_aliases": {
+        "#부족하다": 15
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#용서",
+      "aliases": [
+        "#용서하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 8,
+      "freq_aliases": {
+        "#용서하다": 12
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#살인",
+      "aliases": [
+        "#살인하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 12,
+      "freq_aliases": {
+        "#살인하다": 8
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#더",
+      "aliases": [
+        "#더하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 1,
+      "freq_aliases": {
+        "#더하다": 19
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#비방",
+      "aliases": [
+        "#비방하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 14,
+      "freq_aliases": {
+        "#비방하다": 5
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#금식",
+      "aliases": [
+        "#금식하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 12,
+      "freq_aliases": {
+        "#금식하다": 7
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#변론",
+      "aliases": [
+        "#변론하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 12,
+      "freq_aliases": {
+        "#변론하다": 7
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#사모",
+      "aliases": [
+        "#사모하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 2,
+      "freq_aliases": {
+        "#사모하다": 17
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#존귀",
+      "aliases": [
+        "#존귀하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 15,
+      "freq_aliases": {
+        "#존귀하다": 4
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#안수",
+      "aliases": [
+        "#안수하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 5,
+      "freq_aliases": {
+        "#안수하다": 14
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#명령",
+      "aliases": [
+        "#명령하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 18,
+      "freq_aliases": {
+        "#명령하다": 1
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#칭찬",
+      "aliases": [
+        "#칭찬하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 14,
+      "freq_aliases": {
+        "#칭찬하다": 4
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#시작",
+      "aliases": [
+        "#시작하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 10,
+      "freq_aliases": {
+        "#시작하다": 8
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#화평",
+      "aliases": [
+        "#화평하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 14,
+      "freq_aliases": {
+        "#화평하다": 4
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#공경",
+      "aliases": [
+        "#공경하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 6,
+      "freq_aliases": {
+        "#공경하다": 12
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#노",
+      "aliases": [
+        "#노하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 3,
+      "freq_aliases": {
+        "#노하다": 15
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#확신",
+      "aliases": [
+        "#확신하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 10,
+      "freq_aliases": {
+        "#확신하다": 8
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#풍성",
+      "aliases": [
+        "#풍성하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 5,
+      "freq_aliases": {
+        "#풍성하다": 13
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#시기",
+      "aliases": [
+        "#시기하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 14,
+      "freq_aliases": {
+        "#시기하다": 4
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#능",
+      "aliases": [
+        "#능하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 2,
+      "freq_aliases": {
+        "#능하다": 15
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#불법",
+      "aliases": [
+        "#불법하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 15,
+      "freq_aliases": {
+        "#불법하다": 2
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#도망",
+      "aliases": [
+        "#도망하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 2,
+      "freq_aliases": {
+        "#도망하다": 15
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#대접",
+      "aliases": [
+        "#대접하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 13,
+      "freq_aliases": {
+        "#대접하다": 4
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#가득",
+      "aliases": [
+        "#가득하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 1,
+      "freq_aliases": {
+        "#가득하다": 16
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#속",
+      "aliases": [
+        "#속되다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 9,
+      "freq_aliases": {
+        "#속되다": 7
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#실족",
+      "aliases": [
+        "#실족하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 3,
+      "freq_aliases": {
+        "#실족하다": 13
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#축복",
+      "aliases": [
+        "#축복하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 6,
+      "freq_aliases": {
+        "#축복하다": 10
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#강림",
+      "aliases": [
+        "#강림하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 1,
+      "freq_aliases": {
+        "#강림하다": 15
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#충성",
+      "aliases": [
+        "#충성되다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 11,
+      "freq_aliases": {
+        "#충성되다": 5
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#저주",
+      "aliases": [
+        "#저주하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 12,
+      "freq_aliases": {
+        "#저주하다": 4
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#예비",
+      "aliases": [
+        "#예비되다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 14,
+      "freq_aliases": {
+        "#예비되다": 2
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#마땅",
+      "aliases": [
+        "#마땅하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 1,
+      "freq_aliases": {
+        "#마땅하다": 14
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#계시",
+      "aliases": [
+        "#계시되다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 14,
+      "freq_aliases": {
+        "#계시되다": 1
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#잠잠",
+      "aliases": [
+        "#잠잠하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 1,
+      "freq_aliases": {
+        "#잠잠하다": 14
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#도적질",
+      "aliases": [
+        "#도적질하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 10,
+      "freq_aliases": {
+        "#도적질하다": 5
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#구속",
+      "aliases": [
+        "#구속하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 12,
+      "freq_aliases": {
+        "#구속하다": 3
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#전도",
+      "aliases": [
+        "#전도하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 8,
+      "freq_aliases": {
+        "#전도하다": 7
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#정죄",
+      "aliases": [
+        "#정죄되다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 14,
+      "freq_aliases": {
+        "#정죄되다": 1
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#구제",
+      "aliases": [
+        "#구제하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 7,
+      "freq_aliases": {
+        "#구제하다": 8
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#고소",
+      "aliases": [
+        "#고소하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 8,
+      "freq_aliases": {
+        "#고소하다": 7
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#음란",
+      "aliases": [
+        "#음란하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 10,
+      "freq_aliases": {
+        "#음란하다": 5
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#매",
+      "aliases": [
+        "#매이다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 4,
+      "freq_aliases": {
+        "#매이다": 11
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#안",
+      "aliases": [
+        "#안하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 14,
+      "freq_aliases": {
+        "#안하다": 1
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#의심",
+      "aliases": [
+        "#의심하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 7,
+      "freq_aliases": {
+        "#의심하다": 7
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#준비",
+      "aliases": [
+        "#준비하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 10,
+      "freq_aliases": {
+        "#준비하다": 4
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#용납",
+      "aliases": [
+        "#용납하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 9,
+      "freq_aliases": {
+        "#용납하다": 5
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#주의",
+      "aliases": [
+        "#주의하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 2,
+      "freq_aliases": {
+        "#주의하다": 12
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#온유",
+      "aliases": [
+        "#온유하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 8,
+      "freq_aliases": {
+        "#온유하다": 6
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#역사",
+      "aliases": [
+        "#역사하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 5,
+      "freq_aliases": {
+        "#역사하다": 9
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#참",
+      "aliases": [
+        "#참이다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 11,
+      "freq_aliases": {
+        "#참이다": 2
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#채찍질",
+      "aliases": [
+        "#채찍질하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 9,
+      "freq_aliases": {
+        "#채찍질하다": 4
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#능욕",
+      "aliases": [
+        "#능욕하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 10,
+      "freq_aliases": {
+        "#능욕하다": 3
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#선행",
+      "aliases": [
+        "#선행하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 12,
+      "freq_aliases": {
+        "#선행하다": 1
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#조심",
+      "aliases": [
+        "#조심하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 4,
+      "freq_aliases": {
+        "#조심하다": 9
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#부요",
+      "aliases": [
+        "#부요하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 3,
+      "freq_aliases": {
+        "#부요하다": 10
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#잔치",
+      "aliases": [
+        "#잔치하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 12,
+      "freq_aliases": {
+        "#잔치하다": 1
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#시장",
+      "aliases": [
+        "#시장하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 4,
+      "freq_aliases": {
+        "#시장하다": 9
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#변명",
+      "aliases": [
+        "#변명하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 11,
+      "freq_aliases": {
+        "#변명하다": 2
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#자비",
+      "aliases": [
+        "#자비하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 10,
+      "freq_aliases": {
+        "#자비하다": 3
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#화목",
+      "aliases": [
+        "#화목하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 9,
+      "freq_aliases": {
+        "#화목하다": 4
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#이상",
+      "aliases": [
+        "#이상하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 3,
+      "freq_aliases": {
+        "#이상하다": 10
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#견고",
+      "aliases": [
+        "#견고하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 4,
+      "freq_aliases": {
+        "#견고하다": 9
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#교만",
+      "aliases": [
+        "#교만하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 7,
+      "freq_aliases": {
+        "#교만하다": 6
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#찬미",
+      "aliases": [
+        "#찬미하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 4,
+      "freq_aliases": {
+        "#찬미하다": 8
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#시인",
+      "aliases": [
+        "#시인하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 2,
+      "freq_aliases": {
+        "#시인하다": 10
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#연약",
+      "aliases": [
+        "#연약하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 3,
+      "freq_aliases": {
+        "#연약하다": 9
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#간절",
+      "aliases": [
+        "#간절하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 1,
+      "freq_aliases": {
+        "#간절하다": 11
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#당",
+      "aliases": [
+        "#당하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 4,
+      "freq_aliases": {
+        "#당하다": 8
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#근신",
+      "aliases": [
+        "#근신하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 9,
+      "freq_aliases": {
+        "#근신하다": 3
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#충성",
+      "aliases": [
+        "#충성하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 11,
+      "freq_aliases": {
+        "#충성하다": 1
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#애통",
+      "aliases": [
+        "#애통하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 4,
+      "freq_aliases": {
+        "#애통하다": 8
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#징계",
+      "aliases": [
+        "#징계하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 9,
+      "freq_aliases": {
+        "#징계하다": 3
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#준비",
+      "aliases": [
+        "#준비되다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 10,
+      "freq_aliases": {
+        "#준비되다": 2
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#왕노릇",
+      "aliases": [
+        "#왕노릇하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 3,
+      "freq_aliases": {
+        "#왕노릇하다": 9
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#창조",
+      "aliases": [
+        "#창조하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 9,
+      "freq_aliases": {
+        "#창조하다": 3
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#비",
+      "aliases": [
+        "#비하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 9,
+      "freq_aliases": {
+        "#비하다": 2
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#미혹",
+      "aliases": [
+        "#미혹되다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 8,
+      "freq_aliases": {
+        "#미혹되다": 3
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#감당",
+      "aliases": [
+        "#감당하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 1,
+      "freq_aliases": {
+        "#감당하다": 10
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#허락",
+      "aliases": [
+        "#허락되다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 10,
+      "freq_aliases": {
+        "#허락되다": 1
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#희롱",
+      "aliases": [
+        "#희롱하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 8,
+      "freq_aliases": {
+        "#희롱하다": 3
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#소동",
+      "aliases": [
+        "#소동하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 7,
+      "freq_aliases": {
+        "#소동하다": 4
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#혼인",
+      "aliases": [
+        "#혼인하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 7,
+      "freq_aliases": {
+        "#혼인하다": 4
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#연기",
+      "aliases": [
+        "#연기하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 10,
+      "freq_aliases": {
+        "#연기하다": 1
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#경외",
+      "aliases": [
+        "#경외하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 2,
+      "freq_aliases": {
+        "#경외하다": 9
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#결실",
+      "aliases": [
+        "#결실하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 4,
+      "freq_aliases": {
+        "#결실하다": 7
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#먹",
+      "aliases": [
+        "#먹이다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 2,
+      "freq_aliases": {
+        "#먹이다": 9
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#분",
+      "aliases": [
+        "#분하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 4,
+      "freq_aliases": {
+        "#분하다": 6
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#예배",
+      "aliases": [
+        "#예배하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 3,
+      "freq_aliases": {
+        "#예배하다": 7
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#없이",
+      "aliases": [
+        "#없이하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 5,
+      "freq_aliases": {
+        "#없이하다": 5
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#축사",
+      "aliases": [
+        "#축사하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 6,
+      "freq_aliases": {
+        "#축사하다": 4
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#장사",
+      "aliases": [
+        "#장사되다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 6,
+      "freq_aliases": {
+        "#장사되다": 4
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#궁핍",
+      "aliases": [
+        "#궁핍하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 7,
+      "freq_aliases": {
+        "#궁핍하다": 3
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#유혹",
+      "aliases": [
+        "#유혹하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 8,
+      "freq_aliases": {
+        "#유혹하다": 2
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#안심",
+      "aliases": [
+        "#안심하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 4,
+      "freq_aliases": {
+        "#안심하다": 6
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#욕",
+      "aliases": [
+        "#욕되다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 3,
+      "freq_aliases": {
+        "#욕되다": 7
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#봉사",
+      "aliases": [
+        "#봉사하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 9,
+      "freq_aliases": {
+        "#봉사하다": 1
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#절제",
+      "aliases": [
+        "#절제하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 8,
+      "freq_aliases": {
+        "#절제하다": 2
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#겸손",
+      "aliases": [
+        "#겸손하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 6,
+      "freq_aliases": {
+        "#겸손하다": 4
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#고통",
+      "aliases": [
+        "#고통하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 9,
+      "freq_aliases": {
+        "#고통하다": 1
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#형벌",
+      "aliases": [
+        "#형벌하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 9,
+      "freq_aliases": {
+        "#형벌하다": 1
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#교제",
+      "aliases": [
+        "#교제하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 5,
+      "freq_aliases": {
+        "#교제하다": 4
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#필요",
+      "aliases": [
+        "#필요하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 8,
+      "freq_aliases": {
+        "#필요하다": 1
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#욕",
+      "aliases": [
+        "#욕하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 3,
+      "freq_aliases": {
+        "#욕하다": 6
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#부탁",
+      "aliases": [
+        "#부탁하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 5,
+      "freq_aliases": {
+        "#부탁하다": 4
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#정결",
+      "aliases": [
+        "#정결하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 3,
+      "freq_aliases": {
+        "#정결하다": 6
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#우상숭배",
+      "aliases": [
+        "#우상숭배하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 7,
+      "freq_aliases": {
+        "#우상숭배하다": 2
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#유혹",
+      "aliases": [
+        "#유혹되다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 8,
+      "freq_aliases": {
+        "#유혹되다": 1
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#작별",
+      "aliases": [
+        "#작별하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 2,
+      "freq_aliases": {
+        "#작별하다": 7
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#관용",
+      "aliases": [
+        "#관용하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 5,
+      "freq_aliases": {
+        "#관용하다": 3
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#원망",
+      "aliases": [
+        "#원망하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 3,
+      "freq_aliases": {
+        "#원망하다": 5
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#부정",
+      "aliases": [
+        "#부정하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 2,
+      "freq_aliases": {
+        "#부정하다": 6
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#이야기",
+      "aliases": [
+        "#이야기하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 2,
+      "freq_aliases": {
+        "#이야기하다": 6
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#허물",
+      "aliases": [
+        "#허물하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 7,
+      "freq_aliases": {
+        "#허물하다": 1
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#악독",
+      "aliases": [
+        "#악독하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 7,
+      "freq_aliases": {
+        "#악독하다": 1
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#의지",
+      "aliases": [
+        "#의지하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 2,
+      "freq_aliases": {
+        "#의지하다": 6
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#행선",
+      "aliases": [
+        "#행선하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 7,
+      "freq_aliases": {
+        "#행선하다": 1
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#추수",
+      "aliases": [
+        "#추수하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 6,
+      "freq_aliases": {
+        "#추수하다": 2
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#못",
+      "aliases": [
+        "#못되다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 3,
+      "freq_aliases": {
+        "#못되다": 5
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#존경",
+      "aliases": [
+        "#존경하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 5,
+      "freq_aliases": {
+        "#존경하다": 3
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#재판",
+      "aliases": [
+        "#재판하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 7,
+      "freq_aliases": {
+        "#재판하다": 1
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#강론",
+      "aliases": [
+        "#강론하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 2,
+      "freq_aliases": {
+        "#강론하다": 6
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#여행",
+      "aliases": [
+        "#여행하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 6,
+      "freq_aliases": {
+        "#여행하다": 2
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#무익",
+      "aliases": [
+        "#무익하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 2,
+      "freq_aliases": {
+        "#무익하다": 6
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#주목",
+      "aliases": [
+        "#주목하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 2,
+      "freq_aliases": {
+        "#주목하다": 6
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#통곡",
+      "aliases": [
+        "#통곡하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 3,
+      "freq_aliases": {
+        "#통곡하다": 5
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#완악",
+      "aliases": [
+        "#완악하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 1,
+      "freq_aliases": {
+        "#완악하다": 7
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#멸시",
+      "aliases": [
+        "#멸시하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 3,
+      "freq_aliases": {
+        "#멸시하다": 5
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#거역",
+      "aliases": [
+        "#거역하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 3,
+      "freq_aliases": {
+        "#거역하다": 4
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#동행",
+      "aliases": [
+        "#동행하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 5,
+      "freq_aliases": {
+        "#동행하다": 2
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#예",
+      "aliases": [
+        "#예하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 6,
+      "freq_aliases": {
+        "#예하다": 1
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#반대",
+      "aliases": [
+        "#반대하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 3,
+      "freq_aliases": {
+        "#반대하다": 4
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#보응",
+      "aliases": [
+        "#보응하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 6,
+      "freq_aliases": {
+        "#보응하다": 1
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#고생",
+      "aliases": [
+        "#고생하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 5,
+      "freq_aliases": {
+        "#고생하다": 2
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#부",
+      "aliases": [
+        "#부하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 2,
+      "freq_aliases": {
+        "#부하다": 5
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#굳게",
+      "aliases": [
+        "#굳게하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 1,
+      "freq_aliases": {
+        "#굳게하다": 6
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#안위",
+      "aliases": [
+        "#안위하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 6,
+      "freq_aliases": {
+        "#안위하다": 1
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#질문",
+      "aliases": [
+        "#질문하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 6,
+      "freq_aliases": {
+        "#질문하다": 1
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#대신",
+      "aliases": [
+        "#대신하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 5,
+      "freq_aliases": {
+        "#대신하다": 2
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#통역",
+      "aliases": [
+        "#통역하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 2,
+      "freq_aliases": {
+        "#통역하다": 5
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#민망",
+      "aliases": [
+        "#민망하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 2,
+      "freq_aliases": {
+        "#민망하다": 5
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#경고",
+      "aliases": [
+        "#경고하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 6,
+      "freq_aliases": {
+        "#경고하다": 1
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#강건",
+      "aliases": [
+        "#강건하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 1,
+      "freq_aliases": {
+        "#강건하다": 6
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#배반",
+      "aliases": [
+        "#배반하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 6,
+      "freq_aliases": {
+        "#배반하다": 1
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#전능",
+      "aliases": [
+        "#전능하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 2,
+      "freq_aliases": {
+        "#전능하다": 5
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#탄식",
+      "aliases": [
+        "#탄식하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 3,
+      "freq_aliases": {
+        "#탄식하다": 4
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#사례",
+      "aliases": [
+        "#사례하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 2,
+      "freq_aliases": {
+        "#사례하다": 5
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#생활",
+      "aliases": [
+        "#생활하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 6,
+      "freq_aliases": {
+        "#생활하다": 1
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#소멸",
+      "aliases": [
+        "#소멸하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 1,
+      "freq_aliases": {
+        "#소멸하다": 6
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#계속",
+      "aliases": [
+        "#계속하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 1,
+      "freq_aliases": {
+        "#계속하다": 6
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#종노릇",
+      "aliases": [
+        "#종노릇하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 1,
+      "freq_aliases": {
+        "#종노릇하다": 6
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#찬양",
+      "aliases": [
+        "#찬양하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 3,
+      "freq_aliases": {
+        "#찬양하다": 3
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#낙심",
+      "aliases": [
+        "#낙심하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 3,
+      "freq_aliases": {
+        "#낙심하다": 3
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#감동",
+      "aliases": [
+        "#감동하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 4,
+      "freq_aliases": {
+        "#감동하다": 2
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#판결",
+      "aliases": [
+        "#판결하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 5,
+      "freq_aliases": {
+        "#판결하다": 1
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#무식",
+      "aliases": [
+        "#무식하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 1,
+      "freq_aliases": {
+        "#무식하다": 5
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#분별",
+      "aliases": [
+        "#분별하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 2,
+      "freq_aliases": {
+        "#분별하다": 4
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#해산",
+      "aliases": [
+        "#해산하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 4,
+      "freq_aliases": {
+        "#해산하다": 2
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#주관",
+      "aliases": [
+        "#주관하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 1,
+      "freq_aliases": {
+        "#주관하다": 5
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#순전",
+      "aliases": [
+        "#순전하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 2,
+      "freq_aliases": {
+        "#순전하다": 4
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#요란",
+      "aliases": [
+        "#요란하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 1,
+      "freq_aliases": {
+        "#요란하다": 5
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#지시",
+      "aliases": [
+        "#지시하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 2,
+      "freq_aliases": {
+        "#지시하다": 4
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#장성",
+      "aliases": [
+        "#장성하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 1,
+      "freq_aliases": {
+        "#장성하다": 5
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#예정",
+      "aliases": [
+        "#예정하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 2,
+      "freq_aliases": {
+        "#예정하다": 4
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#유리",
+      "aliases": [
+        "#유리하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 2,
+      "freq_aliases": {
+        "#유리하다": 4
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#들",
+      "aliases": [
+        "#들이다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 4,
+      "freq_aliases": {
+        "#들이다": 2
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#허비",
+      "aliases": [
+        "#허비하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 2,
+      "freq_aliases": {
+        "#허비하다": 4
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#호소",
+      "aliases": [
+        "#호소하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 3,
+      "freq_aliases": {
+        "#호소하다": 3
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#인정",
+      "aliases": [
+        "#인정하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 2,
+      "freq_aliases": {
+        "#인정하다": 4
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#주장",
+      "aliases": [
+        "#주장하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 2,
+      "freq_aliases": {
+        "#주장하다": 4
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#달음질",
+      "aliases": [
+        "#달음질하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 2,
+      "freq_aliases": {
+        "#달음질하다": 4
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#고민",
+      "aliases": [
+        "#고민하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 2,
+      "freq_aliases": {
+        "#고민하다": 3
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#비천",
+      "aliases": [
+        "#비천하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 1,
+      "freq_aliases": {
+        "#비천하다": 4
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#기념",
+      "aliases": [
+        "#기념하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 1,
+      "freq_aliases": {
+        "#기념하다": 4
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#후",
+      "aliases": [
+        "#후하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 3,
+      "freq_aliases": {
+        "#후하다": 2
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#부패",
+      "aliases": [
+        "#부패하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 4,
+      "freq_aliases": {
+        "#부패하다": 1
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#사치",
+      "aliases": [
+        "#사치하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 1,
+      "freq_aliases": {
+        "#사치하다": 4
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#확증",
+      "aliases": [
+        "#확증하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 3,
+      "freq_aliases": {
+        "#확증하다": 2
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#패",
+      "aliases": [
+        "#패하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 4,
+      "freq_aliases": {
+        "#패하다": 1
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#곤고",
+      "aliases": [
+        "#곤고하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 3,
+      "freq_aliases": {
+        "#곤고하다": 2
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#잉태",
+      "aliases": [
+        "#잉태하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 2,
+      "freq_aliases": {
+        "#잉태하다": 3
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#멀리",
+      "aliases": [
+        "#멀리하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 1,
+      "freq_aliases": {
+        "#멀리하다": 4
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#분변",
+      "aliases": [
+        "#분변하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 2,
+      "freq_aliases": {
+        "#분변하다": 3
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#상고",
+      "aliases": [
+        "#상고하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 3,
+      "freq_aliases": {
+        "#상고하다": 2
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#벌",
+      "aliases": [
+        "#벌하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 3,
+      "freq_aliases": {
+        "#벌하다": 2
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#보호",
+      "aliases": [
+        "#보호하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 1,
+      "freq_aliases": {
+        "#보호하다": 4
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#구걸",
+      "aliases": [
+        "#구걸하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 1,
+      "freq_aliases": {
+        "#구걸하다": 4
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#요동",
+      "aliases": [
+        "#요동하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 1,
+      "freq_aliases": {
+        "#요동하다": 4
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#강퍅",
+      "aliases": [
+        "#강퍅하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 4,
+      "freq_aliases": {
+        "#강퍅하다": 1
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#호적",
+      "aliases": [
+        "#호적하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 4,
+      "freq_aliases": {
+        "#호적하다": 1
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#권고",
+      "aliases": [
+        "#권고하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 3,
+      "freq_aliases": {
+        "#권고하다": 2
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#모욕",
+      "aliases": [
+        "#모욕하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 2,
+      "freq_aliases": {
+        "#모욕하다": 3
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#양육",
+      "aliases": [
+        "#양육하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 2,
+      "freq_aliases": {
+        "#양육하다": 3
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#완전",
+      "aliases": [
+        "#완전하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 2,
+      "freq_aliases": {
+        "#완전하다": 3
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#아니",
+      "aliases": [
+        "#아니하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 1,
+      "freq_aliases": {
+        "#아니하다": 4
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#분명",
+      "aliases": [
+        "#분명하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 2,
+      "freq_aliases": {
+        "#분명하다": 3
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#설명",
+      "aliases": [
+        "#설명하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 1,
+      "freq_aliases": {
+        "#설명하다": 4
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#허탄",
+      "aliases": [
+        "#허탄하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 1,
+      "freq_aliases": {
+        "#허탄하다": 4
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#회복",
+      "aliases": [
+        "#회복되다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 2,
+      "freq_aliases": {
+        "#회복되다": 3
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#발견",
+      "aliases": [
+        "#발견하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 2,
+      "freq_aliases": {
+        "#발견하다": 3
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#성결",
+      "aliases": [
+        "#성결하다"
+      ],
+      "reason": "동사→명사 병합",
+      "freq_canonical": 2,
+      "freq_aliases": {
+        "#성결하다": 3
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#예수",
+      "aliases": [
+        "#예수그리스도"
+      ],
+      "reason": "동일 인물/개념 통합",
+      "freq_canonical": 1290,
+      "freq_aliases": {
+        "#예수그리스도": 37
+      },
+      "status": "auto"
+    },
+    {
+      "canonical": "#그리스도",
+      "aliases": [
+        "#그리스도예수"
+      ],
+      "reason": "동일 인물/개념 통합",
+      "freq_canonical": 426,
+      "freq_aliases": {
+        "#그리스도예수": 19
+      },
+      "status": "auto"
+    }
+  ],
+  "hapax_tags": [
+    "#1절",
+    "#가까이",
+    "#가까이가다",
+    "#가능하다",
+    "#가다라",
+    "#가득",
+    "#가락지",
+    "#가룟시몬",
+    "#가룟인",
+    "#가르침받다",
+    "#가리워지다",
+    "#가만두다",
+    "#가만히있다",
+    "#가바다",
+    "#가바도기아",
+    "#가사",
+    "#가시면류관",
+    "#가우다",
+    "#가이사랴빌립보",
+    "#가입",
+    "#가입하다",
+    "#가죽",
+    "#가죽부대",
+    "#가죽종이",
+    "#가죽줄",
+    "#가지고_오다",
+    "#가지말다",
+    "#가지못하다",
+    "#가책",
+    "#가치",
+    "#각국",
+    "#각부분",
+    "#각사람",
+    "#각오하다",
+    "#각인",
+    "#각하",
+    "#간다게",
+    "#간사",
+    "#간섭",
+    "#간절",
+    "#간직하다",
+    "#간청하다",
+    "#갈대아",
+    "#갈라내다",
+    "#갈라서다",
+    "#갈리기아",
+    "#갈릴리인",
+    "#감각없다",
+    "#감다",
+    "#감당",
+    "#감독자",
+    "#감사않다",
+    "#감찰",
+    "#감찰하다",
+    "#감취다",
+    "#감화",
+    "#감히",
+    "#갑절",
+    "#값없이",
+    "#갓",
+    "#갓난아이",
+    "#강가",
+    "#강건",
+    "#강권",
+    "#강령",
+    "#강림",
+    "#강물",
+    "#강제",
+    "#강청하다",
+    "#강퍅하다",
+    "#강포하다",
+    "#강한자",
+    "#갖다드리다",
+    "#갖다주다",
+    "#같이하다",
+    "#갚을것없다",
+    "#개구리",
+    "#개량",
+    "#개키다",
+    "#개혁",
+    "#거꾸러뜨리다",
+    "#거룩않다",
+    "#거룩한행실",
+    "#거룻줄",
+    "#거리낌",
+    "#거리낌_없다",
+    "#거만",
+    "#거부하다",
+    "#거스르",
+    "#거스르지않다",
+    "#거액",
+    "#거역하지말라",
+    "#거저",
+    "#거주하다",
+    "#거짓 선지자",
+    "#거짓말장이",
+    "#거짓말쟁이",
+    "#거짓버리다",
+    "#거짓없다",
+    "#거짓하다",
+    "#거처하다",
+    "#거침없다",
+    "#걱정",
+    "#건전하다",
+    "#건져내다",
+    "#걸러내다",
+    "#걸인",
+    "#검은말",
+    "#겉사람",
+    "#겐그레아",
+    "#격노",
+    "#격노하다",
+    "#격동",
+    "#격동하다",
+    "#격려하다",
+    "#격분하다",
+    "#겪다",
+    "#결단코",
+    "#결단하다",
+    "#결론",
+    "#결말",
+    "#결실기",
+    "#겸비",
+    "#겸하다",
+    "#경",
+    "#경건치않음",
+    "#경고하다",
+    "#경기",
+    "#경대",
+    "#경문",
+    "#경배_안하다",
+    "#경성하다",
+    "#경솔",
+    "#경솔하다",
+    "#경주",
+    "#경책",
+    "#경험",
+    "#경히여기다",
+    "#계교",
+    "#계속",
+    "#계시되다",
+    "#계집아이",
+    "#계집종자녀",
+    "#고국",
+    "#고드란트",
+    "#고라",
+    "#고랑",
+    "#고루다",
+    "#고르반",
+    "#고물",
+    "#고백",
+    "#고삼",
+    "#고상하다",
+    "#고소_사건",
+    "#고스",
+    "#고운베옷",
+    "#고자",
+    "#고집",
+    "#고집없다",
+    "#고창병",
+    "#고통하다",
+    "#곡",
+    "#곤경",
+    "#곤난",
+    "#골로새",
+    "#골육",
+    "#골짜기",
+    "#곰",
+    "#공갈",
+    "#공감하다",
+    "#공개",
+    "#공교",
+    "#공교하다",
+    "#공급",
+    "#공모",
+    "#공수",
+    "#공양",
+    "#공주",
+    "#공평",
+    "#공평치못",
+    "#공평하다",
+    "#공회원",
+    "#공효",
+    "#과거",
+    "#과동",
+    "#과원지기",
+    "#과하다",
+    "#관세",
+    "#관제",
+    "#관할",
+    "#괄시하다",
+    "#광경",
+    "#광대하다",
+    "#광명하다",
+    "#광선",
+    "#괴로워하다",
+    "#괴롭게말라",
+    "#괴롭히지말다",
+    "#괴롭히지말라",
+    "#괴이하다",
+    "#교",
+    "#교양",
+    "#교육",
+    "#교인",
+    "#교중",
+    "#교통",
+    "#구걸",
+    "#구더기",
+    "#구렁",
+    "#구레뇨",
+    "#구류되다",
+    "#구박",
+    "#구변",
+    "#구비하다",
+    "#구습",
+    "#구아도",
+    "#구약",
+    "#구원자",
+    "#구재",
+    "#구주하나님",
+    "#구타",
+    "#국고",
+    "#국세",
+    "#군관",
+    "#군왕",
+    "#굳게",
+    "#굳게잡다",
+    "#굳어지다",
+    "#굴려지다",
+    "#굴복시키다",
+    "#굶다",
+    "#굽게하다",
+    "#궁핍없다",
+    "#권계하다",
+    "#권능자",
+    "#권도",
+    "#권력",
+    "#권세자",
+    "#권위자",
+    "#권유하다",
+    "#궤사",
+    "#궤술",
+    "#귀먹다",
+    "#귀신들림",
+    "#귀정하다",
+    "#규례행하다",
+    "#규모",
+    "#규빗",
+    "#그",
+    "#그것",
+    "#그곳",
+    "#그늘",
+    "#그렇지않으면",
+    "#그레데인",
+    "#그레스게",
+    "#그룹",
+    "#그르다",
+    "#그릇됨",
+    "#그리스도_예수",
+    "#그리스도몸",
+    "#그리스도법",
+    "#그리스도십자가",
+    "#그리스도형상",
+    "#그후",
+    "#근본",
+    "#글라우디오",
+    "#글라우디오_루시아",
+    "#글로바",
+    "#글로에",
+    "#금가락지",
+    "#금년",
+    "#금단",
+    "#금대접",
+    "#금수",
+    "#금잔",
+    "#금지법없다",
+    "#금지하다",
+    "#급하다",
+    "#기념",
+    "#기대",
+    "#기도응답",
+    "#기도처",
+    "#기동하다",
+    "#기드온",
+    "#기록_안되다",
+    "#기상",
+    "#기생라합",
+    "#기술",
+    "#기억나다",
+    "#기억않다",
+    "#기업못하다",
+    "#기오",
+    "#기와",
+    "#기우다",
+    "#기울이다",
+    "#기이히여기다",
+    "#기적",
+    "#기절하다",
+    "#기진하다",
+    "#기초",
+    "#기탄없이",
+    "#긴옷",
+    "#길가",
+    "#길거리",
+    "#길들다",
+    "#길들이다",
+    "#길쌈",
+    "#깁다",
+    "#깃들다",
+    "#깊은옥",
+    "#깊이",
+    "#까다롭다",
+    "#까닭",
+    "#까닭없다",
+    "#까마귀",
+    "#까부르다",
+    "#깨끗함",
+    "#깨달음",
+    "#깨우치다",
+    "#꺼지다",
+    "#꺼지지않다",
+    "#꼬부라지다",
+    "#꼭대기",
+    "#꼴",
+    "#꽂다",
+    "#꽃다",
+    "#꽹과리",
+    "#꾀임",
+    "#꾸다",
+    "#꾸지람",
+    "#꿈꾸다",
+    "#끄다",
+    "#끈기",
+    "#끌려나가다",
+    "#끌리지말라",
+    "#끌어들이다",
+    "#끌어올리다",
+    "#끝까지",
+    "#끝날",
+    "#끝내다",
+    "#끼다",
+    "#나가보다",
+    "#나그네대접",
+    "#나깃수",
+    "#나누지못하다",
+    "#나단",
+    "#나드",
+    "#나물",
+    "#나사렛_예수",
+    "#나사렛_이단",
+    "#나아만",
+    "#나인",
+    "#나홀",
+    "#나훔",
+    "#낙",
+    "#낙개",
+    "#낙망하다",
+    "#낙심하지않다",
+    "#낚시",
+    "#난",
+    "#날리다",
+    "#날새다",
+    "#날서다",
+    "#날아가다",
+    "#날이새다",
+    "#남색",
+    "#남의것",
+    "#남자답다",
+    "#남종",
+    "#남편복종",
+    "#남편사랑",
+    "#낫게하다",
+    "#낭떠러지",
+    "#내것",
+    "#내놓다",
+    "#내려가",
+    "#내력",
+    "#내리달다",
+    "#내면",
+    "#내보내다",
+    "#내세울_것_없다",
+    "#내쉬다",
+    "#내어놓다",
+    "#내어버리다",
+    "#내어주지_않다",
+    "#내주다",
+    "#내치다",
+    "#냄새맡다",
+    "#냉수",
+    "#너그럽다",
+    "#넉넉",
+    "#넉달",
+    "#널조각",
+    "#넓이",
+    "#넓히다",
+    "#넘다",
+    "#넘어가다",
+    "#넘어뜨리다",
+    "#네것",
+    "#네레오",
+    "#네리",
+    "#네모",
+    "#네압볼리",
+    "#네째",
+    "#네째생물",
+    "#네째인",
+    "#네째천사",
+    "#네천사",
+    "#넷",
+    "#년월일시",
+    "#노끈",
+    "#노래",
+    "#노략질",
+    "#노략하다",
+    "#노력하다",
+    "#노릇",
+    "#노중",
+    "#노함",
+    "#녹",
+    "#녹명되다",
+    "#녹보석",
+    "#녹옥",
+    "#논쟁",
+    "#놀",
+    "#놀라",
+    "#놋그릇",
+    "#높은사람",
+    "#높임받다",
+    "#누구든지",
+    "#누기오",
+    "#누추하다",
+    "#눈뜨다",
+    "#눈앞",
+    "#눌리다",
+    "#늑징하다",
+    "#늙은",
+    "#늙은남자",
+    "#늙은여자",
+    "#늙은이",
+    "#니고볼리",
+    "#다",
+    "#다니엘",
+    "#다대오",
+    "#다르다",
+    "#다른사람",
+    "#다리꺾다",
+    "#다마리",
+    "#다말",
+    "#다섯겨리",
+    "#다섯달",
+    "#다섯째",
+    "#다섯째인",
+    "#다섯째천사",
+    "#다수",
+    "#다시_보다",
+    "#다윗나라",
+    "#다윗왕",
+    "#다음",
+    "#다투지않다",
+    "#다행",
+    "#단",
+    "#단련",
+    "#단마음",
+    "#단번에",
+    "#단산",
+    "#단언하다",
+    "#단장하다",
+    "#단축하다",
+    "#닫지_않다",
+    "#달다",
+    "#달라",
+    "#달라하다",
+    "#달려들다",
+    "#달리다",
+    "#달리다굼",
+    "#달마누다",
+    "#달음박질하다",
+    "#달음질하지않다",
+    "#담",
+    "#담대함",
+    "#닷새",
+    "#당_짓다",
+    "#당기다",
+    "#당신",
+    "#당짓",
+    "#당짓다",
+    "#당치못하다",
+    "#당파",
+    "#당황하다",
+    "#닿다",
+    "#대답않다",
+    "#대대로",
+    "#대서하다",
+    "#대수",
+    "#대신주다",
+    "#대야",
+    "#대언자",
+    "#대우",
+    "#대작하다",
+    "#대적없다",
+    "#대접받다",
+    "#대풍",
+    "#대하다",
+    "#대항",
+    "#대항하다",
+    "#대항하지않다",
+    "#더",
+    "#더가려하다",
+    "#더강하다",
+    "#더디",
+    "#더디오",
+    "#더러운말",
+    "#더러운이익",
+    "#더럽지않다",
+    "#더럽히지않다",
+    "#더받다",
+    "#더욱귀하다",
+    "#더위",
+    "#덕세우다",
+    "#덜귀하다",
+    "#덜다",
+    "#덩어리",
+    "#덩이",
+    "#덮이다",
+    "#데라",
+    "#데리고가다",
+    "#데리고나가다",
+    "#도말하다",
+    "#도모하다",
+    "#도무지",
+    "#도살",
+    "#도임",
+    "#도주하다",
+    "#독생하다",
+    "#독자",
+    "#독하다",
+    "#돈바꾸다",
+    "#돈사랑",
+    "#돌레마이",
+    "#돌려대다",
+    "#돌려보내다",
+    "#돌치다",
+    "#돌항아리",
+    "#돕지않다",
+    "#동",
+    "#동거하다",
+    "#동등하다",
+    "#동맹",
+    "#동물",
+    "#동방",
+    "#동방박사",
+    "#동산지기",
+    "#동서",
+    "#동서남북",
+    "#동심하다",
+    "#동이다",
+    "#동정",
+    "#동참",
+    "#동침하다",
+    "#동편",
+    "#돛",
+    "#되라",
+    "#두기오",
+    "#두려워하지마라",
+    "#두려워하지않다",
+    "#두루마기",
+    "#두루마리",
+    "#두르다",
+    "#두세사람",
+    "#두시",
+    "#두아들",
+    "#두어",
+    "#두주인",
+    "#두해",
+    "#둘러비추다",
+    "#둘러싸다",
+    "#둘러앉다",
+    "#둘째사람",
+    "#둘째인",
+    "#둘째천사",
+    "#뒤",
+    "#뒤돌아보다",
+    "#드다",
+    "#드라크마",
+    "#드루배나",
+    "#드루보사",
+    "#드루실라",
+    "#든든하다",
+    "#듣지_못하다",
+    "#듣지못하다",
+    "#들레다",
+    "#들려가다",
+    "#들려주다",
+    "#들수없다",
+    "#들어가기싫다",
+    "#들어가지않다",
+    "#들어주다",
+    "#들여다보다",
+    "#들여보내다",
+    "#들음",
+    "#들창문",
+    "#등대",
+    "#등대하다",
+    "#등등하다",
+    "#등한",
+    "#디도유스도",
+    "#디베료",
+    "#디오누시오",
+    "#디오드레베",
+    "#디오스구로",
+    "#따르지않다",
+    "#땀",
+    "#땅엣것",
+    "#떠나지않다",
+    "#떠돌이",
+    "#떠들다",
+    "#떡덩이",
+    "#떨리다",
+    "#떼어먹지않다",
+    "#뚫다",
+    "#뛰어들다",
+    "#뛰어오르다",
+    "#뜯다",
+    "#뜻대로",
+    "#라마",
+    "#라헬",
+    "#랍오니",
+    "#레기온",
+    "#레멕",
+    "#레사",
+    "#레위족인",
+    "#레판",
+    "#로데",
+    "#로도",
+    "#로마_법",
+    "#루사니아",
+    "#루시아",
+    "#루포",
+    "#룻",
+    "#르우",
+    "#르우벤",
+    "#르호보암",
+    "#리노",
+    "#리비야",
+    "#마가단",
+    "#마게도냐인",
+    "#마곡",
+    "#마귀적",
+    "#마당",
+    "#마디",
+    "#마땅",
+    "#마른나무",
+    "#마병대",
+    "#마술하다",
+    "#마시우다",
+    "#마시지_않다",
+    "#마앗",
+    "#마음눈",
+    "#마침",
+    "#마할랄렐",
+    "#막히지않다",
+    "#만기",
+    "#만류하다",
+    "#만삭",
+    "#만왕",
+    "#만왕의왕",
+    "#만족하다",
+    "#만주",
+    "#만주의주",
+    "#만찬",
+    "#만홀히여기다",
+    "#많은사람",
+    "#많이맡다",
+    "#많이받다",
+    "#많이찾다",
+    "#말_지키다",
+    "#말고",
+    "#말굴레",
+    "#말다툼",
+    "#말못하는우상",
+    "#말미암다",
+    "#말소리",
+    "#말씀가르치다",
+    "#말씀훼방없다",
+    "#말하는소리",
+    "#말할수없다",
+    "#맛다다",
+    "#맛단",
+    "#망령",
+    "#매매하다",
+    "#매인것",
+    "#매일",
+    "#매주일",
+    "#매질하다",
+    "#맹렬히",
+    "#맹수",
+    "#머금다",
+    "#머리_깎다",
+    "#머릿짓",
+    "#먹고마시다",
+    "#먹을것",
+    "#먼나라",
+    "#먼저있다",
+    "#멀리",
+    "#멀리떠나다",
+    "#메대",
+    "#메어치다",
+    "#메우다",
+    "#멘나",
+    "#멜레아",
+    "#멜리데",
+    "#면책하다",
+    "#면하지않다",
+    "#멸망하지않다",
+    "#명령받다",
+    "#명령하다",
+    "#명부",
+    "#명어기지않다",
+    "#명예욕",
+    "#모독하다",
+    "#모두",
+    "#모든사람",
+    "#모든자",
+    "#모든지체",
+    "#모레",
+    "#모본",
+    "#모사",
+    "#모임_없다",
+    "#모집",
+    "#모태",
+    "#목_베이다",
+    "#목격자",
+    "#목구멍",
+    "#목도하다",
+    "#목매다",
+    "#목매어_죽인_것",
+    "#목사",
+    "#목욕하다",
+    "#목적",
+    "#몰록",
+    "#몰아내다",
+    "#몸드리다",
+    "#못돌리다",
+    "#못들어가다",
+    "#못들어오다",
+    "#못따먹다",
+    "#못먹다",
+    "#못메다",
+    "#못믿게하다",
+    "#못받다",
+    "#못살다",
+    "#못쓰다",
+    "#못얻다",
+    "#못열다",
+    "#못자국",
+    "#못잡다",
+    "#못전하다",
+    "#못행하다",
+    "#묘",
+    "#묘지",
+    "#무교절일",
+    "#무궁",
+    "#무라성",
+    "#무례하다",
+    "#무릅쓰다",
+    "#무명",
+    "#무성하다",
+    "#무소하다",
+    "#무식",
+    "#무엇으로",
+    "#무용",
+    "#무의미",
+    "#무자비",
+    "#무자하다",
+    "#무지",
+    "#무할례당",
+    "#묵다",
+    "#묵인하다",
+    "#문_닫히다",
+    "#문벌",
+    "#문지기",
+    "#묻지않다",
+    "#물다",
+    "#물동이",
+    "#물러나다",
+    "#물샘",
+    "#물세례",
+    "#물주다",
+    "#뭍",
+    "#므두셀라",
+    "#미둘레네",
+    "#미디안",
+    "#미래",
+    "#미리알리다",
+    "#미리정하다",
+    "#미쁜말",
+    "#미쁜말씀",
+    "#미쁨",
+    "#미석",
+    "#미움받다",
+    "#미지근하다",
+    "#미치지못하다",
+    "#미항",
+    "#민간",
+    "#민중",
+    "#민회",
+    "#믿는_사람",
+    "#믿는자녀",
+    "#믿음가정",
+    "#믿지못하다",
+    "#밀가루",
+    "#밀리다",
+    "#밀치다",
+    "#바다라",
+    "#바대",
+    "#바드로바",
+    "#바디매오",
+    "#바락",
+    "#바르지않다",
+    "#바른교훈",
+    "#바른말",
+    "#바리새파",
+    "#바보",
+    "#바알",
+    "#바예수",
+    "#반구",
+    "#반대자",
+    "#반대하지않다",
+    "#반듯하다",
+    "#반문",
+    "#반박",
+    "#반발",
+    "#반세겔",
+    "#반역하다",
+    "#반열",
+    "#반포",
+    "#반포자",
+    "#반포하다",
+    "#받아두다",
+    "#받아들이다",
+    "#발견되다",
+    "#발목",
+    "#발생하다",
+    "#발하다",
+    "#밝아지다",
+    "#밥",
+    "#밥상",
+    "#방침",
+    "#방탕없다",
+    "#방탕함",
+    "#방패",
+    "#배고프다",
+    "#배다",
+    "#배도하다",
+    "#배반하다",
+    "#배석자",
+    "#배설물",
+    "#배설하다",
+    "#배약",
+    "#배채우다",
+    "#배척",
+    "#백",
+    "#백데나리온",
+    "#백말",
+    "#백석",
+    "#백세",
+    "#백이십명",
+    "#버가모",
+    "#버리지말라",
+    "#버시",
+    "#번거롭다",
+    "#번뜻하다",
+    "#번민",
+    "#번성",
+    "#번쩍이다",
+    "#벌레",
+    "#벌리다",
+    "#벌받다",
+    "#벌이",
+    "#범법",
+    "#범법자",
+    "#범인",
+    "#범죄자",
+    "#범하지_않다",
+    "#범함",
+    "#법관",
+    "#법정",
+    "#벗어나",
+    "#베",
+    "#베데스다",
+    "#베어버리다",
+    "#베옷",
+    "#베풀지_않다",
+    "#벨렉",
+    "#벨리알",
+    "#변동되다",
+    "#변박",
+    "#변박하다",
+    "#변사",
+    "#변함없다",
+    "#변화",
+    "#변화되다",
+    "#별세",
+    "#병든자",
+    "#병신",
+    "#병정",
+    "#보",
+    "#보답",
+    "#보디올",
+    "#보리",
+    "#보아너게",
+    "#보응하다",
+    "#보이",
+    "#보조",
+    "#보지_못하다",
+    "#보충하다",
+    "#보호",
+    "#보호자",
+    "#복스러운소망",
+    "#복음전함",
+    "#복주다",
+    "#복중",
+    "#본능",
+    "#본받지말다",
+    "#본전",
+    "#본체",
+    "#볼_수_없다",
+    "#봉사하다",
+    "#봉하다",
+    "#뵈닉스",
+    "#뵈뵈",
+    "#뵙다",
+    "#부겔로",
+    "#부끄러워않다",
+    "#부당한가르침",
+    "#부데",
+    "#부득불",
+    "#부름",
+    "#부모공경",
+    "#부복하다",
+    "#부족한지체",
+    "#부지런하다",
+    "#부패없다",
+    "#부패하다",
+    "#북편",
+    "#분간없다",
+    "#분기",
+    "#분노없다",
+    "#분란하다",
+    "#분량",
+    "#분방하다",
+    "#분별없다",
+    "#분봉왕",
+    "#분요하다",
+    "#분주하다",
+    "#분품다",
+    "#불가능",
+    "#불가불",
+    "#불가하다",
+    "#불기둥",
+    "#불러내다",
+    "#불러오다",
+    "#불만",
+    "#불법구속",
+    "#불법자",
+    "#불빛",
+    "#불사름",
+    "#불순종없다",
+    "#불시험",
+    "#불신자",
+    "#불용서",
+    "#불일듯",
+    "#불타다",
+    "#불편하다",
+    "#불평",
+    "#불화하다",
+    "#붉은말",
+    "#붓",
+    "#붙여살다",
+    "#붙잡히다",
+    "#브드나도",
+    "#블레곤",
+    "#비결",
+    "#비교",
+    "#비교하다",
+    "#비난",
+    "#비늘",
+    "#비두니아",
+    "#비밀하다",
+    "#비방하지_말다",
+    "#비석",
+    "#비슷하다",
+    "#비시디아",
+    "#비싸다",
+    "#비유하다",
+    "#비천",
+    "#비췸",
+    "#비치다",
+    "#비탈",
+    "#비판하다",
+    "#빈 들",
+    "#빈궁한자",
+    "#빌라델비아",
+    "#빌레도",
+    "#빌레몬",
+    "#빌롤로고",
+    "#빌어먹다",
+    "#빚진자",
+    "#빛의아들",
+    "#빠뜨리다",
+    "#빠르다",
+    "#빨다",
+    "#빨래",
+    "#빼앗기지않다",
+    "#뺨치",
+    "#뽑히다",
+    "#뿌리박다",
+    "#뿌리박히다",
+    "#사관",
+    "#사내",
+    "#사내아이",
+    "#사독",
+    "#사라지다",
+    "#사람아들",
+    "#사랑스럽다",
+    "#사랑하는자",
+    "#사랑하지말다",
+    "#사렙다",
+    "#사로잡",
+    "#사로잡히다",
+    "#사론",
+    "#사망_없다",
+    "#사모드라게",
+    "#사무치다",
+    "#사방",
+    "#사백년",
+    "#사사",
+    "#사생자",
+    "#사슬",
+    "#사실_아니다",
+    "#사실_확인",
+    "#사십",
+    "#사십세",
+    "#사십육년",
+    "#사양하다",
+    "#사용하다",
+    "#사위다",
+    "#사죄",
+    "#사천",
+    "#사치",
+    "#사형선고",
+    "#사화하다",
+    "#산돌",
+    "#산악",
+    "#산업",
+    "#산제사",
+    "#살기",
+    "#살라",
+    "#살라미",
+    "#살렘",
+    "#살려_두지_못하다",
+    "#살려_두지_않다",
+    "#살림",
+    "#살아계신하나님",
+    "#살아있다",
+    "#살인자",
+    "#살지다",
+    "#살진송아지",
+    "#삶",
+    "#삼손",
+    "#삼십배",
+    "#삼십세",
+    "#삼십팔년",
+    "#삼일_후",
+    "#삼일반",
+    "#삼천",
+    "#삽비라",
+    "#상론",
+    "#상륙",
+    "#상소",
+    "#상속",
+    "#상속하다",
+    "#상실하다",
+    "#상업",
+    "#상의",
+    "#상주다",
+    "#상하지말라",
+    "#상황",
+    "#새끼양",
+    "#새로지으심",
+    "#새롭게",
+    "#새벽별",
+    "#새생명",
+    "#새예루살렘",
+    "#색욕",
+    "#샘물",
+    "#샛별",
+    "#생각나게하다",
+    "#생각않다",
+    "#생각지않다",
+    "#생기다",
+    "#생육하다",
+    "#생질",
+    "#생활하다",
+    "#서",
+    "#서기오바울",
+    "#서기장",
+    "#서로물고먹다",
+    "#서머나",
+    "#서머인",
+    "#서있다",
+    "#서판",
+    "#서편",
+    "#석",
+    "#석달",
+    "#선객",
+    "#선견",
+    "#선비",
+    "#선언",
+    "#선주",
+    "#선진",
+    "#선체",
+    "#선한말",
+    "#선한본",
+    "#선한양심",
+    "#선한일버리다",
+    "#선한일열심",
+    "#선한충성",
+    "#선행하다",
+    "#설명",
+    "#섬길수없다",
+    "#섭리",
+    "#성_밖에_있다",
+    "#성령받다",
+    "#성령새롭게하다",
+    "#성령세례",
+    "#성령소욕",
+    "#성령약속",
+    "#성령없다",
+    "#성령열매",
+    "#성령좇다",
+    "#성립하다",
+    "#성문밖",
+    "#성벽",
+    "#성전고",
+    "#성취되다",
+    "#성품",
+    "#세가지",
+    "#세간",
+    "#세겔",
+    "#세겜",
+    "#세공업자",
+    "#세나",
+    "#세대의아들",
+    "#세라",
+    "#세력",
+    "#세례받다",
+    "#세리장",
+    "#세마포옷",
+    "#세베대아들",
+    "#세상못박히다",
+    "#세상적",
+    "#세상정욕버리다",
+    "#세속",
+    "#세움받다",
+    "#세째인",
+    "#세째천사",
+    "#세째하늘",
+    "#세천사",
+    "#셀롯",
+    "#셈",
+    "#셈하다",
+    "#셋",
+    "#셋돈",
+    "#셋집",
+    "#셋째",
+    "#소나기",
+    "#소동_없다",
+    "#소동치마라",
+    "#소동케하다",
+    "#소득",
+    "#소란",
+    "#소리_지르다",
+    "#소망없다",
+    "#소멸",
+    "#소바더",
+    "#소성하다",
+    "#소스데네",
+    "#소시바더",
+    "#속량",
+    "#속임수",
+    "#속전",
+    "#속죄소",
+    "#손_잡다",
+    "#손대접",
+    "#손마르다",
+    "#손붙들다",
+    "#손수건",
+    "#손짓",
+    "#손할례당",
+    "#손해",
+    "#솟아나다",
+    "#쇠문",
+    "#쇠잔하다",
+    "#쇠하지않다",
+    "#수가",
+    "#수고롭다",
+    "#수군수군",
+    "#수난",
+    "#수라구사",
+    "#수로보니게",
+    "#수목",
+    "#수산나",
+    "#수일",
+    "#수전절",
+    "#수족",
+    "#수종",
+    "#수종하다",
+    "#수직",
+    "#숙이다",
+    "#순결하다",
+    "#순두게",
+    "#순식간",
+    "#순종치말다",
+    "#순하다",
+    "#술객",
+    "#술수",
+    "#숨",
+    "#숭배하다",
+    "#쉼",
+    "#쉽지않다",
+    "#스게와",
+    "#스다구",
+    "#스도이고",
+    "#스룩",
+    "#스블론",
+    "#스스로정죄",
+    "#슬피",
+    "#습기",
+    "#승낙",
+    "#승리하다",
+    "#승천하다",
+    "#승하다",
+    "#시민권",
+    "#시비",
+    "#시신",
+    "#시원하다",
+    "#시위대",
+    "#시위병",
+    "#시집보내다",
+    "#시키다",
+    "#식구",
+    "#식다",
+    "#식민지",
+    "#식사하다",
+    "#식음",
+    "#식주인",
+    "#신기다",
+    "#신당",
+    "#신령한노래",
+    "#신뢰",
+    "#신문",
+    "#신문소",
+    "#신사",
+    "#신사적이다",
+    "#신실치않다",
+    "#신원",
+    "#신원하다",
+    "#신자",
+    "#실루기아",
+    "#실루아노",
+    "#실수",
+    "#실천",
+    "#실패",
+    "#싫다",
+    "#심방하다",
+    "#심복",
+    "#심비",
+    "#심장",
+    "#심지",
+    "#심판대",
+    "#심판받다",
+    "#십리",
+    "#십사년",
+    "#싸우",
+    "#싹나다",
+    "#쌓이다",
+    "#썩어지다",
+    "#썩을면류관",
+    "#썩지않을것",
+    "#쑥",
+    "#쓰스",
+    "#쓴물",
+    "#쓴뿌리",
+    "#쓸개",
+    "#쓸것",
+    "#쓸다",
+    "#쓸데_없다",
+    "#쓸데있다",
+    "#쓸모",
+    "#씌우다",
+    "#씨름",
+    "#씻기다",
+    "#씻음",
+    "#아가야지방",
+    "#아가이고",
+    "#아겔다마",
+    "#아구스도",
+    "#아끼지않다",
+    "#아는자",
+    "#아니",
+    "#아데마",
+    "#아래와_같다",
+    "#아레다왕",
+    "#아름다운지체",
+    "#아리스도불로",
+    "#아마겟돈",
+    "#아모스",
+    "#아몬",
+    "#아무것도못되다",
+    "#아바",
+    "#아바돈",
+    "#아바아버지",
+    "#아박삿",
+    "#아벨레",
+    "#아볼로니아",
+    "#아볼루온",
+    "#아브라함딸",
+    "#아브라함복",
+    "#아브라함아들",
+    "#아브라함자손",
+    "#아브라함품",
+    "#아비아달",
+    "#아비야",
+    "#아비훗",
+    "#아소도",
+    "#아순그리도",
+    "#아우",
+    "#아첨",
+    "#아첨하다",
+    "#아켈라오",
+    "#아킴",
+    "#아킵보",
+    "#아하스",
+    "#아홉",
+    "#악감",
+    "#악귀들리다",
+    "#악독하다",
+    "#악심",
+    "#악한날",
+    "#악한말",
+    "#악한세대",
+    "#악한영",
+    "#악한자",
+    "#악형",
+    "#악화",
+    "#안개어둠",
+    "#안나",
+    "#안돈시키다",
+    "#안드로니고",
+    "#안디바드리",
+    "#안먹다",
+    "#안목",
+    "#안식후첫날",
+    "#안약",
+    "#안위하다",
+    "#안일",
+    "#안정하다",
+    "#안치하다",
+    "#안하다",
+    "#앉지말라",
+    "#알",
+    "#알_수_없다",
+    "#알갱이",
+    "#알고싶다",
+    "#알리지않다",
+    "#알아주다",
+    "#암블리아",
+    "#암비볼리",
+    "#암탉",
+    "#암혈",
+    "#압비아",
+    "#압제받다",
+    "#압제하다",
+    "#앗달리아",
+    "#앗디",
+    "#앗사리온",
+    "#앞",
+    "#앞문",
+    "#앞서가다",
+    "#애굽사람",
+    "#애굽인",
+    "#애논",
+    "#애타",
+    "#야렛",
+    "#약대털",
+    "#약속자녀",
+    "#약속자손",
+    "#약한양심",
+    "#약한지체",
+    "#얀나",
+    "#얀네",
+    "#얌브레",
+    "#양문",
+    "#양분",
+    "#양선",
+    "#양육받다",
+    "#양친",
+    "#어거하다",
+    "#어그러지다",
+    "#어깨",
+    "#어눌하다",
+    "#어둠의일",
+    "#어떻게",
+    "#어리석은변론",
+    "#어린",
+    "#어린아기",
+    "#어서",
+    "#어제",
+    "#억지할례",
+    "#언도하다",
+    "#언약하다",
+    "#언어",
+    "#언쟁",
+    "#얼마나",
+    "#얽매이다",
+    "#엄금하다",
+    "#엄위",
+    "#업신여김없다",
+    "#엎다",
+    "#엎으다",
+    "#에디오피아",
+    "#에르",
+    "#에바다",
+    "#에배네도",
+    "#에브라임",
+    "#에비구레오",
+    "#에슬리",
+    "#엘람",
+    "#엘루마",
+    "#엘르아살",
+    "#엘리사",
+    "#엘리에서",
+    "#엘마담",
+    "#엠마오",
+    "#여김",
+    "#여드레",
+    "#여러_해",
+    "#여럿",
+    "#여망",
+    "#여섯",
+    "#여섯째인",
+    "#여신",
+    "#여왕",
+    "#여자들",
+    "#여전하다",
+    "#여제자",
+    "#여짜다",
+    "#여호사밧",
+    "#여황",
+    "#역군",
+    "#역리",
+    "#역할",
+    "#연결하다",
+    "#연고",
+    "#연구하다",
+    "#연기하다",
+    "#연달하다",
+    "#연락",
+    "#연소하다",
+    "#연안",
+    "#연약함",
+    "#열_이틀",
+    "#열국",
+    "#열기",
+    "#열네대",
+    "#열두살",
+    "#열두조상",
+    "#열두지파",
+    "#열정",
+    "#열제자",
+    "#열지않다",
+    "#열한제자",
+    "#염병",
+    "#염소새끼",
+    "#염치",
+    "#엿새",
+    "#영문밖",
+    "#영벌",
+    "#영분별",
+    "#영생소망",
+    "#영생하다",
+    "#영성",
+    "#영원토록",
+    "#영원한처소",
+    "#영적예배",
+    "#영지",
+    "#영화",
+    "#예고",
+    "#예로부터",
+    "#예리",
+    "#예산하다",
+    "#예상못한",
+    "#예수영",
+    "#예수증거",
+    "#예수흔적",
+    "#예하다",
+    "#옛",
+    "#옛 계명",
+    "#옛것",
+    "#옛적",
+    "#오래",
+    "#오른눈",
+    "#오만",
+    "#오정",
+    "#오직",
+    "#오찬",
+    "#오해",
+    "#옥졸",
+    "#옥중",
+    "#온역",
+    "#온유심령",
+    "#온전히",
+    "#올라앉다",
+    "#올름바",
+    "#옷_지키다",
+    "#옷가",
+    "#옷감",
+    "#옷술",
+    "#완성",
+    "#완악",
+    "#왕권",
+    "#왕노릇하지못하다",
+    "#왕복",
+    "#왕성하다",
+    "#왕족",
+    "#외",
+    "#외국",
+    "#외딸",
+    "#외롭다",
+    "#외아들",
+    "#외인아니다",
+    "#외조모",
+    "#왼손",
+    "#요구하다",
+    "#요남",
+    "#요다",
+    "#요담",
+    "#요동",
+    "#요란",
+    "#요람",
+    "#요림",
+    "#요세",
+    "#요섹",
+    "#요아난",
+    "#요안나",
+    "#요엘",
+    "#욕되게하다",
+    "#욕됨",
+    "#욕망",
+    "#욥",
+    "#용감하다",
+    "#용도",
+    "#용모",
+    "#용신하다",
+    "#우겨쌈",
+    "#우둔하다",
+    "#우러러보다",
+    "#우뢰소리",
+    "#우르바노",
+    "#우리야",
+    "#우매",
+    "#우맹",
+    "#우상_숭배",
+    "#우상_제물",
+    "#우상제물",
+    "#우애",
+    "#우애하다",
+    "#우주",
+    "#운동",
+    "#운동장",
+    "#운전하다",
+    "#움직이다",
+    "#웃음",
+    "#원망없이",
+    "#원수되다",
+    "#원칙",
+    "#원통",
+    "#원통하다",
+    "#월삭",
+    "#위대",
+    "#위문하다",
+    "#위안",
+    "#위의",
+    "#위임",
+    "#위치",
+    "#위하",
+    "#위하여",
+    "#유구무언",
+    "#유니아",
+    "#유대_무리",
+    "#유대땅",
+    "#유두고",
+    "#유라굴로",
+    "#유명",
+    "#유모",
+    "#유순하다",
+    "#유언하다",
+    "#유업못받다",
+    "#유업못얻다",
+    "#유여하다",
+    "#유오디아",
+    "#유인",
+    "#유족하다",
+    "#유쾌",
+    "#유쾌하다",
+    "#유향",
+    "#유혹되다",
+    "#육개월",
+    "#육백육십육",
+    "#육십",
+    "#육십배",
+    "#육정",
+    "#육체기회",
+    "#육체모양",
+    "#육체소욕",
+    "#육체약함",
+    "#육체욕심",
+    "#육체일",
+    "#육체자랑",
+    "#율리아",
+    "#율리오",
+    "#율법_문제",
+    "#율법다툼",
+    "#율법아래없다",
+    "#율법저주",
+    "#율법전체",
+    "#율법지키지않다",
+    "#으불로",
+    "#은감실",
+    "#은인",
+    "#은장색",
+    "#은행",
+    "#은혜끼치다",
+    "#은혜롭다",
+    "#음모",
+    "#음성변하다",
+    "#음심",
+    "#음악",
+    "#음탕",
+    "#읍내",
+    "#의례",
+    "#의뢰",
+    "#의뢰하다",
+    "#의무",
+    "#의소망",
+    "#의심치않다",
+    "#의심하지않다",
+    "#의자엎다",
+    "#의탁",
+    "#의탁하다",
+    "#의향",
+    "#의혹",
+    "#이간붙이다",
+    "#이갈다",
+    "#이것",
+    "#이날",
+    "#이다",
+    "#이론",
+    "#이루지않다",
+    "#이르지_말라",
+    "#이르지말라",
+    "#이르지못하다",
+    "#이름하다",
+    "#이만만",
+    "#이면",
+    "#이모",
+    "#이물",
+    "#이상히여기다",
+    "#이생",
+    "#이성",
+    "#이세벨",
+    "#이스라엘인",
+    "#이와",
+    "#이전",
+    "#이제",
+    "#이질",
+    "#이해",
+    "#이해하다",
+    "#익다",
+    "#인간",
+    "#인간한계",
+    "#인내하다",
+    "#인류",
+    "#인봉_않다",
+    "#인사하다",
+    "#인색",
+    "#인정치않다",
+    "#인하다",
+    "#일가",
+    "#일곱나팔",
+    "#일곱눈",
+    "#일곱대접",
+    "#일곱뿔",
+    "#일곱째인",
+    "#일구이언",
+    "#일러주다",
+    "#일렀다",
+    "#일루리곤",
+    "#일르다",
+    "#일만달란트",
+    "#일백",
+    "#일상",
+    "#일시간",
+    "#일어앉다",
+    "#일용하다",
+    "#일월성신",
+    "#일점일획",
+    "#일주야",
+    "#일찍",
+    "#일치",
+    "#일흔다섯",
+    "#일흔번",
+    "#잃다얻다",
+    "#잃은드라크마",
+    "#잃은양",
+    "#잃지않다",
+    "#임마누엘",
+    "#임신",
+    "#임의",
+    "#임의로",
+    "#임자",
+    "#임종",
+    "#입_치다",
+    "#입교하다",
+    "#입법자",
+    "#잇사갈",
+    "#있으라",
+    "#잉태못하다",
+    "#잊어버리다",
+    "#자객",
+    "#자긍하다",
+    "#자기만찬",
+    "#자기사랑",
+    "#자기죄",
+    "#자기짐",
+    "#자녀사랑",
+    "#자르다",
+    "#자비량하다",
+    "#자색",
+    "#자유여자자녀",
+    "#자유케되다",
+    "#자의적숭배",
+    "#자정",
+    "#자족하다",
+    "#자존하다",
+    "#자책하다",
+    "#자취",
+    "#자칭",
+    "#자칭하다",
+    "#작정되다",
+    "#잔멸하다",
+    "#잔치하다",
+    "#잠그다",
+    "#잠자는자",
+    "#잠잠",
+    "#잡수다",
+    "#잡아먹",
+    "#장광",
+    "#장담하다",
+    "#장려하다",
+    "#장례법",
+    "#장사지내다",
+    "#장성",
+    "#장수하다",
+    "#장애",
+    "#장인",
+    "#재갈",
+    "#재능",
+    "#재다",
+    "#재촉",
+    "#재판_자리",
+    "#재판석",
+    "#재판하다",
+    "#쟁기",
+    "#쟁론하다",
+    "#쟁투",
+    "#저",
+    "#저는자",
+    "#저술",
+    "#저울",
+    "#저자",
+    "#저주하지말다",
+    "#저축",
+    "#저축하다",
+    "#적당하다",
+    "#적시다",
+    "#적은누룩",
+    "#전날",
+    "#전도인",
+    "#전도자",
+    "#전무하다",
+    "#전송",
+    "#전심전력하다",
+    "#전장",
+    "#전토",
+    "#전폐하다",
+    "#전하",
+    "#절반",
+    "#절제못하다",
+    "#젊은",
+    "#젊은남자",
+    "#젊은여자",
+    "#점령하다",
+    "#점없다",
+    "#젓다",
+    "#정가되다",
+    "#정세",
+    "#정오",
+    "#정욕심",
+    "#정욕적",
+    "#정죄되다",
+    "#정처",
+    "#정탐",
+    "#정탐군",
+    "#정한때",
+    "#정혼하다",
+    "#젖먹이",
+    "#제어하라",
+    "#제일",
+    "#제자도",
+    "#제출하지_않다",
+    "#조급",
+    "#조롱하다",
+    "#조물",
+    "#조물주",
+    "#조반",
+    "#조상유전",
+    "#조화",
+    "#족보이야기",
+    "#존재",
+    "#존중하다",
+    "#졸",
+    "#종교성",
+    "#종기",
+    "#종노릇",
+    "#종려가지",
+    "#종려나무",
+    "#종류",
+    "#종멍에",
+    "#종신",
+    "#종이",
+    "#종이축",
+    "#종자",
+    "#종졸",
+    "#좆다",
+    "#좋아않다",
+    "#좋은것",
+    "#좋은것함께하다",
+    "#좋은날",
+    "#좋은뜻",
+    "#좋은옷",
+    "#좌우",
+    "#좌절",
+    "#죄악",
+    "#죄정함",
+    "#죄패",
+    "#주_이름",
+    "#주고받다",
+    "#주관",
+    "#주나라",
+    "#주떡",
+    "#주려죽다",
+    "#주만찬",
+    "#주몸",
+    "#주무시다",
+    "#주사자",
+    "#주의_뜻",
+    "#주이름",
+    "#주잔",
+    "#주저하다",
+    "#주죽음",
+    "#죽다살다",
+    "#죽은_자",
+    "#죽을뻔",
+    "#죽일_죄",
+    "#준공",
+    "#줄",
+    "#줄수없다",
+    "#중간",
+    "#중매",
+    "#중상",
+    "#중생씻음",
+    "#중언부언하다",
+    "#중요",
+    "#중요하다",
+    "#중풍환자",
+    "#중히여기다",
+    "#쥐엄열매",
+    "#즐겨내",
+    "#증거장막",
+    "#증명",
+    "#증명하지_못하다",
+    "#증언",
+    "#증참",
+    "#증험",
+    "#지구",
+    "#지극히크다",
+    "#지기",
+    "#지나다니다",
+    "#지나치다",
+    "#지도자",
+    "#지도하다",
+    "#지목하다",
+    "#지성소",
+    "#지식말씀",
+    "#지어지다",
+    "#지으다",
+    "#지음",
+    "#지족",
+    "#지체하지_않다",
+    "#지체하지않다",
+    "#지침",
+    "#지향",
+    "#지혜말씀",
+    "#지혜없다",
+    "#직고",
+    "#직고하다",
+    "#직임",
+    "#직행하다",
+    "#진",
+    "#진동",
+    "#진리배반",
+    "#진리지식",
+    "#진멸하다",
+    "#진실로",
+    "#진실함",
+    "#질문하다",
+    "#질병",
+    "#질서",
+    "#짊어지다",
+    "#짐서로지다",
+    "#짐작하다",
+    "#짐지다",
+    "#집안일",
+    "#집엎드리다",
+    "#집채우다",
+    "#집회",
+    "#짓밟다",
+    "#징벌",
+    "#짚",
+    "#짝지다",
+    "#짝짓다",
+    "#짠물",
+    "#찌끼",
+    "#찢어지지않다",
+    "#차서",
+    "#착고",
+    "#착한행실",
+    "#찬란하다",
+    "#찬성",
+    "#찬송시",
+    "#참가",
+    "#참감람나무",
+    "#참된것",
+    "#참떡",
+    "#참소않다",
+    "#참아들",
+    "#참여",
+    "#참으로",
+    "#참하늘",
+    "#참형상",
+    "#창",
+    "#창군",
+    "#창세전",
+    "#창조물",
+    "#창질",
+    "#채찍",
+    "#책임회피",
+    "#책하다",
+    "#처",
+    "#처결",
+    "#처리하다",
+    "#처자",
+    "#처치하다",
+    "#처하다",
+    "#천거서",
+    "#천거하다",
+    "#천군",
+    "#천기",
+    "#천사숭배",
+    "#천사장",
+    "#천사지시",
+    "#철학",
+    "#철학자",
+    "#첫번",
+    "#첫사람",
+    "#첫언약",
+    "#첫째천사",
+    "#첫태",
+    "#청",
+    "#청결",
+    "#청결하다",
+    "#청구하다",
+    "#청옥",
+    "#청원",
+    "#청하지말다",
+    "#청한사람",
+    "#청황색말",
+    "#체질",
+    "#체휼",
+    "#체휼하다",
+    "#초대거절",
+    "#초대하다",
+    "#초막절",
+    "#총회",
+    "#최후",
+    "#추악",
+    "#출교하다",
+    "#출입하다",
+    "#충동",
+    "#충동시키다",
+    "#충동하다",
+    "#충성하다",
+    "#충신",
+    "#충족하다",
+    "#취리하다",
+    "#측은히여기다",
+    "#치리자",
+    "#치우다",
+    "#치우치다",
+    "#친속",
+    "#친아버지",
+    "#친절",
+    "#친절하다",
+    "#칠",
+    "#칠시",
+    "#칠형제",
+    "#침노",
+    "#침묵",
+    "#침입하다",
+    "#침향",
+    "#칭송하다",
+    "#칭찬받다",
+    "#칭함",
+    "#커지다",
+    "#쾌락사랑",
+    "#큰글자",
+    "#큰날",
+    "#큰목자",
+    "#큰상",
+    "#큰잔치",
+    "#큰제사장",
+    "#타고나다",
+    "#타락",
+    "#탁류",
+    "#탄생",
+    "#탈",
+    "#탐내다",
+    "#탐욕없다",
+    "#태장",
+    "#태중",
+    "#태평",
+    "#택정",
+    "#택정하다",
+    "#터굳어지다",
+    "#터럭",
+    "#털",
+    "#털옷",
+    "#토굴",
+    "#토론",
+    "#토색",
+    "#토성",
+    "#토지",
+    "#통달하다",
+    "#통일",
+    "#통일하다",
+    "#통지",
+    "#통지하다",
+    "#통치하다",
+    "#통하다",
+    "#통행하다",
+    "#투구",
+    "#투기하지말라",
+    "#투표",
+    "#특권",
+    "#특별하다",
+    "#튼튼",
+    "#틀",
+    "#틈타다",
+    "#티없다",
+    "#파괴",
+    "#파멸",
+    "#파선",
+    "#파선하다",
+    "#파송",
+    "#파수",
+    "#파수군",
+    "#판결하다",
+    "#팔년",
+    "#팔십",
+    "#패역",
+    "#패하다",
+    "#펴지못하다",
+    "#편견",
+    "#편당",
+    "#폄론",
+    "#폄론하다",
+    "#평론하다",
+    "#평상",
+    "#평안히",
+    "#평지",
+    "#포도주잔",
+    "#포도주틀",
+    "#포박",
+    "#포장",
+    "#포행",
+    "#폭풍",
+    "#표면",
+    "#표명",
+    "#표범",
+    "#표상",
+    "#푯대",
+    "#푸른나무",
+    "#풀어지다",
+    "#풍류",
+    "#풍부",
+    "#풍부하다",
+    "#풍성히부어주다",
+    "#풍세",
+    "#풍조",
+    "#피고",
+    "#피곤않다",
+    "#피리불다",
+    "#피방울",
+    "#피하지못하다",
+    "#피할길",
+    "#피흘리다",
+    "#피흘림",
+    "#필요없다",
+    "#필요예비",
+    "#필요하다",
+    "#필하다",
+    "#핍박면하다",
+    "#핍박받다",
+    "#핍박자",
+    "#핑계",
+    "#핑계치못하다",
+    "#핑계하다",
+    "#하감하다",
+    "#하나님계명",
+    "#하나님교훈",
+    "#하나님믿음",
+    "#하나님사랑",
+    "#하나님사자",
+    "#하나님시인",
+    "#하나님없다",
+    "#하나님영",
+    "#하나님은혜",
+    "#하나님이_스라엘",
+    "#하나님인",
+    "#하나님천사",
+    "#하나되다",
+    "#하란",
+    "#하루살이",
+    "#하룻길",
+    "#하물",
+    "#하지않다",
+    "#학대",
+    "#학대받다",
+    "#학문없다",
+    "#학술",
+    "#한번",
+    "#한성령",
+    "#한시",
+    "#한육체",
+    "#핥다",
+    "#함께모이다",
+    "#함께서다",
+    "#함정",
+    "#합당",
+    "#합당치못하다",
+    "#합력하다",
+    "#합심",
+    "#합의",
+    "#항구",
+    "#항만",
+    "#항상있다",
+    "#항아리",
+    "#해롭게하다",
+    "#해마다",
+    "#해물",
+    "#해방",
+    "#해방하다",
+    "#해산수고",
+    "#해석",
+    "#해석하다",
+    "#해없다",
+    "#해치다",
+    "#해하지않다",
+    "#햇빛",
+    "#행동",
+    "#행로",
+    "#행선하다",
+    "#행위부인",
+    "#행위아님",
+    "#행장",
+    "#행할의무",
+    "#향기",
+    "#향단",
+    "#향로",
+    "#향료",
+    "#향방",
+    "#향연",
+    "#허다하다",
+    "#허락되다",
+    "#허락안하다",
+    "#허랑방탕하다",
+    "#허리띠",
+    "#허마",
+    "#허모게네",
+    "#허무하다",
+    "#허물다",
+    "#허물없다",
+    "#허물하다",
+    "#허사",
+    "#허영",
+    "#허탄",
+    "#허탄한이야기",
+    "#헌물",
+    "#헛것",
+    "#헛되이죽다",
+    "#헛된말",
+    "#헛된영광",
+    "#헛말",
+    "#헤로디온",
+    "#헤롯궁",
+    "#헤롯당원",
+    "#헤버",
+    "#헬라말",
+    "#현재",
+    "#혈기마르다",
+    "#혈루",
+    "#협력하다",
+    "#협착하다",
+    "#형벌하다",
+    "#형편",
+    "#호령",
+    "#호색하다",
+    "#호세아",
+    "#호송",
+    "#호적하다",
+    "#호화롭다",
+    "#호흡",
+    "#혹하게하다",
+    "#혼",
+    "#혼기",
+    "#혼란",
+    "#혼미",
+    "#혼미하다",
+    "#혼인자리",
+    "#혼잡",
+    "#홍마노",
+    "#홍해",
+    "#화관",
+    "#화답하다",
+    "#화려하다",
+    "#화목시키다",
+    "#화목제",
+    "#화전",
+    "#화친",
+    "#화합",
+    "#화합하다",
+    "#화해하다",
+    "#확실",
+    "#확실하다",
+    "#환영하다",
+    "#환하다",
+    "#활",
+    "#활동하다",
+    "#황금",
+    "#황소",
+    "#황옥",
+    "#횃불",
+    "#회_칠한_담",
+    "#회개치않다",
+    "#회계하다",
+    "#회칠",
+    "#획",
+    "#효",
+    "#효력",
+    "#효력없다",
+    "#효유하다",
+    "#효험",
+    "#후견인",
+    "#후예",
+    "#후욕",
+    "#후욕하다",
+    "#후패",
+    "#후회없다",
+    "#훈계하다",
+    "#훈도",
+    "#훔치다",
+    "#훤화",
+    "#훼방않다",
+    "#훼방자",
+    "#휘두르다",
+    "#흉배",
+    "#흐르다",
+    "#흑운",
+    "#희망",
+    "#희미하다",
+    "#희생",
+    "#흰두루마기",
+    "#흰말",
+    "#힘세다",
+    "#힘없다"
+  ]
+}
